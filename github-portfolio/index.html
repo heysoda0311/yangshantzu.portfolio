@@ -128,24 +128,16 @@ h2.num{font-weight:700;color:var(--ink);font-size:20px}
 dl.info{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 28px;margin:0}
 dl.info dt{color:var(--ink-mute);font-size:13px;letter-spacing:.12em;padding-top:2px}
 dl.info dd{margin:0;overflow-wrap:break-word}
+.pgrid>div:first-child .tl li{grid-template-columns:1fr}
 .tl{list-style:none;padding:0;margin:0}
 .tl li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 20px;padding:13px 0;border-bottom:1px solid rgba(140,132,117,.35);margin:0;line-height:1.7}
 .tl li:first-child{border-top:1px solid rgba(140,132,117,.35)}
 .tl .d{color:var(--ink-mute);font-size:13px;white-space:nowrap;font-family:var(--font-numeric);font-variant-numeric:tabular-nums}
 .tl .s{grid-column:1/-1;color:var(--ink-mute);font-size:13px}
 @media(max-width:560px){.tl li{grid-template-columns:1fr}}
+.pgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(36px,6vw,72px)}
+@media(max-width:760px){.pgrid{grid-template-columns:1fr}}
 .tools{color:var(--ink-soft);line-height:2.1}
-/* profile: info strip, then one row per section (label left, list right) */
-.prof{display:grid;gap:48px}
-.prof dl.info{grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px;border-top:1px solid rgba(140,132,117,.35)}
-.prof dl.info>div{min-width:0;padding:14px 0;border-bottom:1px solid rgba(140,132,117,.35)}
-.prof dl.info>.w2{grid-column:span 2}
-.prof dl.info dt{font-size:12px;padding:0;margin-bottom:4px}
-.prow{display:grid;grid-template-columns:128px minmax(0,1fr);gap:0 28px;align-items:start}
-.prow>h3{margin:0;padding-top:13px;font-size:17px;line-height:1.7}
-.prow .tools{margin:0;padding:13px 0;border-top:1px solid rgba(140,132,117,.35);border-bottom:1px solid rgba(140,132,117,.35);line-height:1.9}
-@media(max-width:760px){.prow{grid-template-columns:1fr}.prow>h3{padding-top:0;margin-bottom:12px}}
-@media(max-width:560px){.prof dl.info{grid-template-columns:repeat(2,minmax(0,1fr))}.prof dl.info>.w2{grid-column:1/-1}}
 .hero .side .yr{text-orientation:upright;letter-spacing:.06em}
 .tools span+span::before{content:"・";color:var(--ink-mute);margin:0 .3em}
 
@@ -266,7 +258,9 @@ dl.info .copy{padding:4px 8px;font-size:11px}
 footer{padding-block:clamp(140px,18vw,200px) 120px}
 footer .wrap{display:block}
 footer .mincho-title{font-size:clamp(36px,5vw,60px)}
-footer dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 28px;margin:44px 0 0;font-size:16px}
+footer dl{display:inline-grid;grid-template-columns:auto minmax(0,1fr);gap:10px 28px;margin:44px 0 0;font-size:16px;text-align:left}
+footer .wrap>div{display:flex;flex-direction:column;align-items:center;text-align:center}
+footer .zen-divider{width:120px;margin-inline:auto}
 footer dt{color:var(--ink-mute);font-size:12px;letter-spacing:.18em;padding-top:4px}
 footer dd{margin:0;font-family:var(--font-numeric);letter-spacing:.06em;user-select:all;overflow-wrap:anywhere}
 @media(max-width:620px){footer .wrap{grid-template-columns:1fr}}
@@ -328,6 +322,7 @@ footer dd{margin:0;font-family:var(--font-numeric);letter-spacing:.06em;user-sel
   .pbody>.pb{margin-top:0!important}
   #skills{padding-top:1mm}
   #skills h2.num{font-size:22px}
+  .pgrid{row-gap:0}
   #profile .tl .s{line-height:1.5}
   #skills h2.num{margin-bottom:8px}
   .sk h3{font-size:15px;margin-bottom:4px}
@@ -342,10 +337,9 @@ footer dd{margin:0;font-family:var(--font-numeric);letter-spacing:.06em;user-sel
   .hero .tag{margin-top:36px}
   .hero .seal{margin-top:36px}
   .photo{margin-top:16px}
-  .prof{gap:12px}
-  .prof dl.info>div{padding:5px 0}
-  .prow>h3{padding-top:4px;font-size:15px}
-  .prow .tools{padding:4px 0;line-height:1.7}
+  .pgrid{gap:36px}
+  .pgrid h3{margin-top:10px}
+  #profile dl.info{gap:4px 28px}
   .tl li{padding:4px 0;line-height:1.6}
   .sk{gap:10px 36px}
   .result{padding:22px 0 16px}
@@ -358,9 +352,7 @@ footer dd{margin:0;font-family:var(--font-numeric);letter-spacing:.06em;user-sel
   .talk img{max-height:200px;object-fit:contain}
   .gal .fit img{aspect-ratio:16/10}
   ul.sub{font-size:12.5px}
-  .prow{grid-template-columns:118px minmax(0,1fr)!important}
-  .prof dl.info{grid-template-columns:minmax(0,.55fr) minmax(0,.8fr) minmax(0,.5fr) minmax(0,1fr) minmax(0,1.45fr)!important;gap:0 18px}
-  .prof dl.info>.w2{grid-column:auto}
+  .pgrid{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr)!important}
   .cols{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important}
   .about{grid-template-columns:minmax(0,1fr) minmax(0,2fr)!important}
   .sk{grid-template-columns:repeat(2,minmax(0,1fr))!important}
@@ -376,13 +368,12 @@ footer dd{margin:0;font-family:var(--font-numeric);letter-spacing:.06em;user-sel
   #p3 .cols{gap:28px}
   /* keep groups whole */
   h2,h3,h4,.figtitle,.meta{break-after:avoid}
-  .cols,.result,.gal,.collab,.nums,.sk,.clinics,figure,.talk,.tl li,li,.dumb,#events,#csr,dl.info,.prow,footer .wrap{break-inside:avoid}
+  .cols,.result,.gal,.collab,.nums,.sk,.pgrid>div,.clinics,figure,.talk,.tl li,li,.dumb,#events,#csr,dl.info,footer .wrap{break-inside:avoid}
 }
 </style>
 
 </head>
 <body>
-
 <nav class="mini-map" aria-label="목차">
 <a href="#top"><span class="dot"></span><span class="label">처음</span></a>
 <a href="#about"><span class="dot"></span><span class="label">소개</span></a>
@@ -433,15 +424,29 @@ footer dd{margin:0;font-family:var(--font-numeric);letter-spacing:.06em;user-sel
 <section id="profile" class="chap"><div class="wrap">
 <h2 class="num">프로필</h2>
 <div>
-<div class="prof">
+<div class="pgrid">
+<div>
 <dl class="info">
-<div><dt>국적</dt><dd>대만</dd></div>
-<div><dt>생년월일</dt><dd>1997.03.11</dd></div>
-<div><dt>비자</dt><dd>D-10</dd></div>
-<div><dt>연락처</dt><dd class="cp"><span>010-2906-6772</span><button type="button" class="copy" data-copy="010-2906-6772">복사</button></dd></div>
-<div class="w2"><dt>이메일</dt><dd class="cp"><span>heysoda0311@naver.com</span><button type="button" class="copy" data-copy="heysoda0311@naver.com">복사</button></dd></div>
+<dt>국적</dt><dd>대만</dd>
+<dt>생년월일</dt><dd>1997.03.11</dd>
+<dt>연락처</dt><dd class="cp"><span>010-2906-6772</span><button type="button" class="copy" data-copy="010-2906-6772">복사</button></dd>
+<dt>이메일</dt><dd class="cp"><span>heysoda0311@naver.com</span><button type="button" class="copy" data-copy="heysoda0311@naver.com">복사</button></dd>
+<dt>비자</dt><dd>D-10</dd>
 </dl>
-<div class="prow b-career"><h3><span class="ink-dot"></span>경력</h3>
+<h3><span class="ink-dot"></span>학력</h3>
+<ul class="tl">
+<li><span><img class="lg" src="img/i_sogang.png" alt="">서강대학교 신문방송학과 석사</span><span class="d">2023.09 – 2026.02</span></li>
+<li><span><img class="lg" src="img/i_shihhsin.png" alt="">Taiwan Shih Hsin University 학사</span><span class="d">2015.09 – 2019.06</span></li>
+</ul>
+<h3><span class="ink-dot"></span>언어</h3>
+<ul class="tl">
+<li><span>한국어</span><span class="d">TOPIK 6급</span><span class="s">한국이민영주적격시험 합격</span></li>
+<li><span>번체 중국어</span><span class="d">Native</span></li>
+<li><span>간체 중국어</span><span class="d">Native</span></li>
+</ul>
+</div>
+<div>
+<h3><span class="ink-dot"></span>경력</h3>
 <ul class="tl">
 <li><span><img class="lg" src="img/i_howz.png" alt="">Howz Media Communication Lab 홍보물 디자인 (파트타임)</span><span class="d">2024.06 (3일)</span></li>
 <li><span><img class="lg" src="img/i_yongye.png" alt="">YongYe Construction Co., Ltd. 공공 공사 PM</span><span class="d">2019.06 – 2021.12</span><span class="s">2년 7개월</span></li>
@@ -449,14 +454,7 @@ footer dd{margin:0;font-family:var(--font-numeric);letter-spacing:.06em;user-sel
 <li><span><img class="lg" src="img/i_shihhsin.png" alt="">Taiwan Shih Hsin University 연구보조원 (파트타임)</span><span class="d">2017.07 – 2019.07</span></li>
 <li><span><img class="lg" src="img/i_watsons.png" alt="">Watson's Taiwan 매장 스태프 (파트타임)</span><span class="d">2017.03 – 2017.09</span><span class="s">매장 약사와 뷰티 제품·건강기능식품 효능 분석 및 고객 설명 담당</span></li>
 </ul>
-</div>
-<div class="prow b-edu"><h3><span class="ink-dot"></span>학력</h3>
-<ul class="tl">
-<li><span><img class="lg" src="img/i_sogang.png" alt="">서강대학교 신문방송학과 석사</span><span class="d">2023.09 – 2026.02</span></li>
-<li><span><img class="lg" src="img/i_shihhsin.png" alt="">Taiwan Shih Hsin University 학사</span><span class="d">2015.09 – 2019.06</span></li>
-</ul>
-</div>
-<div class="prow b-award"><h3><span class="ink-dot"></span>수상 · 활동</h3>
+<h3><span class="ink-dot"></span>수상 · 활동</h3>
 <ul class="tl">
 <li><span>2025 한국PR학회 가을철 정기학술대회 발표</span><span class="d">2025.12</span></li>
 <li><span>서강대학교 외국인 유학생 멘토</span><span class="d">2025.03 – 2026.02</span></li>
@@ -464,15 +462,7 @@ footer dd{margin:0;font-family:var(--font-numeric);letter-spacing:.06em;user-sel
 <li><span>서강대학교 글로벌 장학생</span><span class="d">2023.09 – 2025.08</span></li>
 <li><span>2019 MCEI Taipei 마케팅 커뮤니케이션 우수상 — Shalom! Israel (팀 수상)</span><span class="d">2019.07</span></li>
 </ul>
-</div>
-<div class="prow b-lang"><h3><span class="ink-dot"></span>언어</h3>
-<ul class="tl">
-<li><span>한국어</span><span class="d">TOPIK 6급</span><span class="s">한국이민영주적격시험 합격</span></li>
-<li><span>번체 중국어</span><span class="d">Native</span></li>
-<li><span>간체 중국어</span><span class="d">Native</span></li>
-</ul>
-</div>
-<div class="prow b-tools"><h3><span class="ink-dot"></span>툴</h3>
+<h3><span class="ink-dot"></span>툴</h3>
 <p class="tools"><span>SPSS</span><span>Excel · PowerPoint</span><span>Google Docs · Sheets</span><span>Photoshop · Illustrator</span><span>InDesign · Premiere Pro</span><span>Notion</span><span>Claude · ChatGPT</span></p>
 </div>
 </div>
