@@ -115,6 +115,8 @@ h2.num{font-weight:700;color:var(--ink);font-size:20px}
 .about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(28px,5vw,56px);align-items:start}
 .about .quote{display:flex;gap:28px;align-items:flex-start;justify-content:center}
 .about .quote .tategaki{font-size:19px;color:var(--ink);letter-spacing:.24em;line-height:2.2}
+.about .quote .tategaki.two{white-space:normal}
+.tategaki .tcy{text-combine-upright:all;letter-spacing:0}
 .about .lead{font:400 18px/1.95 var(--font-display);margin-bottom:22px}
 .photo{width:150px;height:auto;aspect-ratio:4/5;object-fit:cover;border:1px solid rgba(140,132,117,.4);margin-top:36px}
 .nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 18px;margin-top:76px}
@@ -405,11 +407,11 @@ footer dd{margin:0;font-family:var(--font-numeric);letter-spacing:.06em;user-sel
 <h2 class="num">소개</h2>
 <div>
 <div class="about">
-<div class="quote"><p class="tategaki">실제 반응을 읽습니다</p><img class="photo" src="img/me.jpg" alt="양선아 프로필 사진" width="560" height="700"></div>
+<div class="quote"><p class="tategaki two">약 <span class="tcy">50</span>명의 후보 중 <span class="tcy">11</span>명,<br>선정 기준은 댓글이었습니다</p><img class="photo" src="img/me.jpg" alt="양선아 프로필 사진" width="560" height="700"></div>
 <div>
-<p class="lead">실제 반응을 기준으로 인플루언서를 고르고 채널을 키우는 대만 출신 인플루언서·콘텐츠 마케터 양선아입니다.</p>
-<p>대만 원어민으로서 한국 브랜드의 메시지를 중국·대만 소비자의 언어로 현지화하고, 한국·대만 소비자 조사로 시장별 반응 차이를 직접 확인했습니다.</p>
-<p>Photoshop·Illustrator·Premiere Pro로 콘텐츠를 만들고 Excel로 섭외·발행 일정을 관리하며, 캠페인 전 과정을 책임지겠습니다.</p>
+<p class="lead">게시물 반응과 댓글의 진정성을 기준으로 인플루언서를 선정하는 인플루언서·콘텐츠 마케터 양선아입니다.</p>
+<p>번체·간체 중국어 원어민으로서 중국·대만 소비자의 언어로 메시지를 전합니다. 석사 논문에서는 한국·대만 20대 332명을 조사해 시장별 반응 차이를 확인했습니다.</p>
+<p>Photoshop·Illustrator·Premiere Pro로 콘텐츠를 제작하고, Excel로 섭외·발행 일정을 관리합니다.</p>
 </div>
 </div>
 <div class="nums">
@@ -549,7 +551,8 @@ footer dd{margin:0;font-family:var(--font-numeric);letter-spacing:.06em;user-sel
 <ul class="two">
 <li>캠페인 연계 이스라엘 여행 패키지 2회 출발</li>
 <li>오프라인 행사 5회 진행, 누적 <span class="hi">도달 1만 3천여 명</span>, 참여 1,263명</li>
-<li>페이스북 페이지 신규 개설 후 <span class="hi">팔로워 2,024명 확보</span> (경쟁사 1,958 추월)</li>
+<li>페이스북 페이지 신규 개설 후 <span class="hi">팔로워 2,024명 확보</span></li>
+<li>페이지 좋아요 2,004 (경쟁사 1,958 추월)</li>
 <li>대만 온라인 뉴스 보도 3건</li>
 <li><span class="hi">2019 MCEI Taipei 마케팅 커뮤니케이션 우수상 (팀 수상)</span></li>
 </ul>
