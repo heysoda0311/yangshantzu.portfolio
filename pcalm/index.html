@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>양선아 YANG SHAN TZU 포트폴리오</title>
+<meta name="description" content="양선아 YANG SHAN TZU 포트폴리오 · 대만·홍콩 인플루언서 마케터">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:"LINE Seed KR";src:url(fonts/LINESeedKR-Th.woff2) format("woff2");font-weight:100 300;font-display:swap}
+@font-face{font-family:"LINE Seed KR";src:url(fonts/LINESeedKR-Rg.woff2) format("woff2");font-weight:400 500;font-display:swap}
+@font-face{font-family:"LINE Seed KR";src:url(fonts/LINESeedKR-Bd.woff2) format("woff2");font-weight:600 900;font-display:swap}
+:root{color-scheme:light dark;
+--bg:light-dark(#fffffa,#0f1626);--card:light-dark(#ffffff,#182238);--ink:light-dark(#2c2c2c,#eef2fa);--mute:light-dark(#6c756c,#a9b3c4);
+--line:light-dark(#e2e7ef,#2a3654);--wine:light-dark(#3c5482,#1c2a48);--wine2:light-dark(#2f4670,#6f93d6);--on:#fffffa;
+--acc:light-dark(#ff751f,#ff8a3d);--soft:light-dark(#e9f0fc,#22304f);--gold:#ffa25c;--blue:light-dark(#4193ff,#6aaaff);--navy:#3c5482;--f:"LINE Seed KR","Noto Sans TC","Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body,button{word-break:keep-all;overflow-wrap:break-word;line-break:strict}
+h1,h2,h3,h4,.k,.big,.num b{text-wrap:balance}
+p,li,figcaption,small{text-wrap:pretty}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 var(--f);overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{line-height:1.12;margin:0;letter-spacing:-.02em}
+h2{font-size:clamp(26px,3.6vw,44px);font-weight:700}
+h3{font-size:20px;font-weight:700}
+p{margin:0}
+ul{margin:0;padding-left:1.1em}li{margin:.25em 0}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+nav{position:sticky;top:0;z-index:20;display:flex;gap:18px;align-items:center;justify-content:space-between;padding:12px max(5vw,16px);background:var(--wine);color:var(--on)}
+nav b{font-weight:700;font-size:17px}
+nav .links{display:flex;gap:4px;flex-wrap:wrap}
+nav a{text-decoration:none;font-size:14px;padding:8px 12px;border-radius:99px;opacity:.85;transition:background .2s,opacity .2s}
+nav a:hover,nav a:focus-visible{background:rgba(255,255,255,.14);opacity:1;outline:none}
+@media(max-width:640px){nav .links a:nth-child(n+3){display:none}}
+
+/* hero */
+.hero{background:var(--wine);color:var(--on);position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,4vw,64px);align-items:center}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.hero .who{font-size:15px;opacity:.8;margin-bottom:14px}
+.hero h1{font-size:clamp(30px,5.4vw,60px);font-weight:700;line-height:1.08}
+.hero h1 small{display:block;font-size:.42em;font-weight:100;opacity:.75;margin-top:10px;letter-spacing:.02em}
+.hero .lead{margin-top:22px;font-size:clamp(17px,1.6vw,20px);max-width:34em;opacity:.92}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chip{border:1px solid rgba(255,255,255,.3);border-radius:99px;padding:6px 14px;font-size:14px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:32px}
+.stat{background:rgba(255,255,255,.08);border-radius:20px;padding:18px 16px;transition:transform .3s,background .3s}
+.stat:hover{transform:translateY(-4px);background:rgba(255,255,255,.14)}
+.stat .n{font-size:clamp(30px,3.6vw,44px);font-weight:700;color:var(--gold);line-height:1}
+.stat .l{font-size:14px;margin-top:8px;opacity:.9}
+@media(max-width:480px){.stats{grid-template-columns:minmax(0,1fr)}.stat{display:flex;gap:14px;align-items:baseline}}
+
+/* phone */
+.stage{position:relative;display:grid;place-items:center;min-height:520px}
+.glow{position:absolute;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,var(--wine2),transparent 70%)}
+.phone{position:relative;width:min(290px,78vw);aspect-ratio:9/18.5;border-radius:42px;background:#1a2338;padding:12px;box-shadow:0 30px 60px rgba(0,0,0,.35),inset 0 0 0 2px #34446a;animation:float 6s ease-in-out infinite}
+.screen{height:100%;border-radius:32px;background:#fffffa;color:#2c2c2c;overflow:hidden;display:flex;flex-direction:column}
+.ph-top{display:flex;align-items:center;gap:10px;padding:16px 14px 10px;font-size:13px}
+.av{width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,#ffb37a,#ff751f)}
+.ph-top b{display:block;font-size:13px}.ph-top span{color:#6c756c;font-size:11px}
+.shot{margin:0 10px;border-radius:18px;flex:none;aspect-ratio:9/10;background:#eef2f8;position:relative;overflow:hidden;cursor:zoom-in}
+.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.04);transition:opacity .8s ease,transform 3.2s ease}
+.shot img.on{opacity:1;transform:scale(1)}
+.shot .cnt{position:absolute;top:8px;right:8px;z-index:2;background:rgba(26,35,56,.55);color:#fff;font:700 10px/1 var(--f);padding:4px 7px;border-radius:10px}
+.shot .dots{position:absolute;left:0;right:0;bottom:8px;z-index:2;display:flex;justify-content:center;gap:5px}
+.shot .dots button{width:6px;height:6px;padding:0;border:0;border-radius:3px;background:rgba(255,255,255,.75);box-shadow:0 0 0 1px rgba(60,84,130,.3);cursor:pointer;transition:width .3s,background .3s}
+.shot .dots button.on{width:16px;background:#4193ff}
+.cap{padding:12px 14px 6px;font:700 14px/1.4 var(--f)}
+.likes{display:flex;gap:14px;padding:0 14px;font-size:12px;color:#6c756c;align-items:center}
+.heart{color:#ff751f;font-size:16px;display:inline-block;animation:beat 1.6s ease-in-out infinite}
+.cmts{padding:8px 12px;display:flex;flex-direction:column;gap:6px;margin-top:auto;margin-bottom:12px}
+.cm{align-self:flex-start;background:#eef2f8;border-radius:14px 14px 14px 4px;padding:6px 12px;font:400 13px/1.35 var(--f);opacity:0;transform:translateY(10px) scale(.95);animation:pop .5s forwards}
+.cm:nth-child(1){animation-delay:1s}.cm:nth-child(2){animation-delay:1.8s}.cm:nth-child(3){animation-delay:2.6s;background:#ffe6d5;color:#c2500a}
+.float{position:absolute;background:var(--card);color:var(--ink);border-radius:16px;padding:10px 14px;font-size:13px;box-shadow:0 12px 30px rgba(0,0,0,.22);animation:float 5s ease-in-out infinite}
+.float b{display:block;font-size:20px;color:var(--acc)}
+.stage{margin-top:64px}@media(max-width:860px){.stage{margin-top:96px}}.f1{bottom:calc(100% - 8px);left:0;animation-delay:-1s}.f2{bottom:14%;right:0;animation-delay:-2.5s}.f3{top:46%;right:-4px;animation-delay:-4s}
+@media(max-width:860px){.f1{left:2%}.f2{right:2%}.f3{display:none}}
+@keyframes float{50%{transform:translateY(-12px)}}
+@keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.3)}30%{transform:scale(1)}}
+@keyframes pop{to{opacity:1;transform:none}}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.rise{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+.d1{animation-delay:.1s}.d2{animation-delay:.25s}.d3{animation-delay:.4s}.d4{animation-delay:.55s}
+
+/* section heads */
+.head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:28px}
+.head p{color:var(--mute);max-width:36em}
+
+/* home cards */
+.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+@media(max-width:980px){.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.grid4{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--card);border-radius:24px;padding:24px;border:1px solid var(--line);transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
+.card:hover{transform:translateY(-6px);box-shadow:0 20px 40px rgba(60,84,130,.14)}
+.skill .big{font-size:30px;font-weight:700;color:var(--acc);line-height:1.1;margin:14px 0 6px}
+.skill ul{color:var(--mute);font-size:15px;padding-left:0;list-style:none}
+.skill li::before{content:"· "}
+.tag{display:inline-block;font-size:15px;font-weight:700;color:var(--wine2);background:var(--soft);border-radius:99px;padding:4px 12px}
+:root[data-theme=dark] .tag{color:#a9c8ff}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .tag{color:#a9c8ff}}
+
+/* projects */
+.pgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+@media(max-width:760px){.pgrid{grid-template-columns:minmax(0,1fr)}}
+.proj{display:flex;flex-direction:column;gap:14px;text-decoration:none;position:relative;overflow:hidden;min-height:280px}
+.proj .k{font-size:clamp(34px,5vw,56px);font-weight:700;color:var(--acc);line-height:1}
+.proj .k small{font-size:15px;font-weight:400;color:var(--mute);display:block;margin-top:8px;line-height:1.4}
+.proj .meta{font-size:15px;color:var(--mute)}
+.proj .go{margin-top:auto;display:flex;align-items:center;gap:8px;font-weight:700;color:var(--wine2)}
+:root[data-theme=dark] .proj .go{color:#a9c8ff}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .proj .go{color:#a9c8ff}}
+.proj .go i{display:inline-block;transition:transform .3s;font-style:normal}
+.proj:hover .go i{transform:translateX(6px)}
+.proj::after{content:"";position:absolute;right:-60px;top:-60px;width:180px;height:180px;border-radius:50%;background:var(--soft);transition:transform .5s;z-index:0}
+.proj:hover::after{transform:scale(1.4)}
+.proj>*{position:relative;z-index:1}
+
+/* case page */
+.case{display:none}
+body.casing .home{display:none}
+body.casing .case.on{display:block}
+.back{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:99px;border:1px solid var(--line);background:var(--card);text-decoration:none;font-weight:700;margin-bottom:24px}
+.back:hover{background:var(--soft)}
+.cbanner{background:var(--wine);color:var(--on)}
+.cbanner .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:32px;align-items:end}
+@media(max-width:820px){.cbanner .wrap{grid-template-columns:minmax(0,1fr)}}
+.cbanner h1{font-size:clamp(26px,4.4vw,46px);font-weight:700}
+.cbanner .org{opacity:.8;margin-bottom:12px}
+.facts{display:grid;gap:10px;font-size:15px}
+.facts div{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid rgba(255,255,255,.18);padding-bottom:8px}
+.facts span{opacity:.75}
+.meter{height:10px;border-radius:99px;background:rgba(255,255,255,.18);overflow:hidden;margin-top:6px}
+.meter i{display:block;height:100%;background:var(--gold);border-radius:99px;width:0;transition:width 1.2s cubic-bezier(.2,.7,.2,1)}
+.cgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+@media(max-width:820px){.cgrid{grid-template-columns:minmax(0,1fr)}}
+.cgrid .wide{grid-column:1/-1}
+.blk h3{margin-bottom:12px;display:flex;align-items:center;gap:10px;color:var(--wine2)}
+.blk h3::before{content:"";width:10px;height:10px;border-radius:50%;background:currentColor}
+.blk ul{color:var(--ink)}
+.insight{background:var(--soft);border-color:transparent}
+.note{font-size:15px;color:var(--mute);margin-top:14px}
+
+/* visuals */
+.funnel{display:grid;gap:10px}
+.fr{display:grid;grid-template-columns:8em minmax(0,1fr);gap:12px;align-items:center;font-size:15px}
+.bar{height:34px;border-radius:10px;background:var(--line);overflow:hidden}
+.bar i{display:flex;align-items:center;justify-content:flex-end;padding-right:12px;height:100%;width:0;background:var(--acc);color:#fff;font-weight:700;font-size:15px;border-radius:10px;transition:width 1.3s cubic-bezier(.2,.7,.2,1);white-space:nowrap}
+.bar i.w{background:var(--wine2)}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
+.num{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px}
+.num b{display:block;font-size:30px;font-weight:700;color:var(--acc);line-height:1.1}
+.num span{font-size:15px;color:var(--mute)}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.chart{display:grid;gap:18px}
+.cg h4{margin:0 0 8px;font-size:15px}
+.cg .row{display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:10px;align-items:center;margin:6px 0;font-size:15px}
+.cg .verdict{font-size:15px;font-weight:700;color:var(--acc);margin-top:2px}
+.cg .verdict.no{color:var(--mute);font-weight:400}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:15px;color:var(--mute)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+
+/* pcalm */
+.pcalm{background:var(--wine);color:var(--on)}
+.pcalm .head p{color:var(--on);opacity:.8}
+.mkt{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+@media(max-width:980px){.mkt{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.mkt{grid-template-columns:minmax(0,1fr)}}
+.mk{background:rgba(255,255,255,.07);border-radius:22px;padding:20px;transition:background .3s,transform .3s}
+.mk:hover{background:rgba(255,255,255,.13);transform:translateY(-4px)}
+.mk h3{font-size:16px;opacity:.8;font-weight:400;margin-bottom:12px}
+.mk p{font-size:15px;margin:8px 0}
+.mk em{font-style:normal;font-weight:700;color:var(--gold)}
+.tabs{display:flex;gap:8px;margin:40px 0 18px;flex-wrap:wrap}
+.tab{min-height:44px;padding:0 20px;border-radius:99px;border:1px solid rgba(255,255,255,.35);background:transparent;color:var(--on);font:700 16px var(--f);cursor:pointer;transition:background .25s,color .25s}
+.tab[aria-selected=true]{background:var(--on);color:var(--wine)}
+.tab:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.plan{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+@media(max-width:820px){.plan{grid-template-columns:minmax(0,1fr)}}
+.plan .card{background:var(--card);color:var(--ink);border:0}
+.steps{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:10px 0}
+.step{background:var(--soft);border-radius:14px;padding:10px 14px;font-weight:700;font-size:15px}
+.arrow{color:var(--acc);font-weight:700}
+.quote{font:700 18px/1.5 var(--f);color:var(--acc);margin-top:10px}
+.kol{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:14px}
+.kol .card{background:var(--card);color:var(--ink);border:0;padding:20px}
+.kol .who2{display:flex;justify-content:space-between;gap:8px;align-items:center;margin-bottom:8px}
+.kol .who2 b{font-size:18px}
+.kol p{font-size:15px;color:var(--mute)}
+.kol .to{margin-top:10px;font-weight:700;font-size:15px}
+.loop{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:14px;counter-reset:s}
+@media(max-width:820px){.loop{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.loop{grid-template-columns:minmax(0,1fr)}}
+.lp{background:rgba(255,255,255,.07);border-radius:20px;padding:18px;position:relative;transition:background .3s}
+.lp.hot{background:rgba(255,162,92,.22)}
+.lp h3{font-size:17px;margin-bottom:8px;color:var(--gold)}
+.lp p{font-size:15px;opacity:.9}
+.diag{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px}
+@media(max-width:640px){.diag{grid-template-columns:minmax(0,1fr)}}
+.dg{background:rgba(255,255,255,.07);border-radius:16px;padding:14px 16px;font-size:15px}
+.dg b{color:var(--gold)}
+.src{font-size:15px;opacity:.7;margin-top:18px}
+
+/* profile */
+.tl{position:relative;margin-top:12px;isolation:isolate}
+.tl::before,.tl::after{content:"";position:absolute;width:260px;height:260px;border-radius:50%;filter:blur(70px);opacity:.3;z-index:-1;pointer-events:none}
+.tl::before{background:var(--blue);left:6%;top:40%}.tl::after{background:var(--acc);right:8%;top:0}
+.tl-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.tl-tabs button{font:inherit;font-weight:700;min-height:44px;padding:8px 20px;border-radius:99px;cursor:pointer;color:var(--wine2);border:1px solid color-mix(in srgb,#fff 60%,transparent);background:color-mix(in srgb,var(--card) 55%,transparent);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);transition:background .3s,color .3s}
+.tl-tabs button[aria-selected=true]{background:var(--wine2);color:#fffffa;border-color:transparent}
+.tl-view{overflow:hidden;border-radius:24px;border:1px solid color-mix(in srgb,#fff 60%,transparent);background:color-mix(in srgb,var(--card) 55%,transparent);-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4);box-shadow:0 20px 40px rgba(60,84,130,.12);touch-action:pan-y}
+.tl-track{display:flex;transition:transform .55s cubic-bezier(.2,.8,.2,1)}
+.tl-p{flex:0 0 100%;padding:6px 26px 10px}
+.tl-p .ti:last-child{border-bottom:0}
+
+.ti{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.ti span{color:var(--mute);font-size:15px}
+@media(max-width:520px){.ti{grid-template-columns:minmax(0,1fr);gap:2px}}
+.two{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:18px}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+.kv{display:grid;grid-template-columns:5em minmax(0,1fr);gap:8px 12px;font-size:15px}
+.kv span{color:var(--mute)}
+footer{background:var(--wine);color:var(--on)}
+footer h2{font-size:clamp(30px,6vw,72px)}
+footer .ct{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+footer .ct a,footer .ct span{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:99px;background:rgba(255,255,255,.1);text-decoration:none;font-weight:700}
+footer .ct a:hover{background:rgba(255,255,255,.2)}
+.copy{border:0;cursor:pointer;color:var(--on);font:700 16px var(--f);min-height:44px;padding:0 20px;border-radius:99px;background:var(--acc)}
+
+/* hand-drawn labels (PPT style) */
+.hand,.blk h3,footer h2,.pt{font-family:var(--f);font-weight:700;letter-spacing:0}
+.blk h3{font-size:22px}
+
+.pt{display:inline-block;align-self:flex-start;background:var(--navy);color:#fffffa;border-radius:99px;padding:7px 18px;font-size:16px;line-height:1.1;transform:rotate(-2deg)}
+nav b{font-size:19px;letter-spacing:-.02em}
+nav b span{color:var(--gold);margin-left:6px;font-weight:100}
+.hero h1 small{color:#9cc6ff;opacity:1}
+.hero .who{font-size:18px;font-weight:700;opacity:1;color:var(--gold);letter-spacing:.01em}
+/* LINE Seed KR weight system: Bd 700 titles/figures/actions, Rg 400 body, Th 100 large secondary lines */
+.head p,.hero .lead{font-weight:400}
+.cbanner .org{font-weight:100;font-size:20px;opacity:.9}
+footer h2{font-weight:700;letter-spacing:-.03em}
+.hero h1{letter-spacing:-.03em}
+.stat .l,.num span,.facts span,.ti span,.kv span,.gal figcaption,.note,.src,.legend{font-weight:400}
+.chip{font-weight:400}
+/* overview / demo / extension / education */
+.ov,.demo,.exc.link{text-decoration:none;display:flex;flex-direction:column}
+.ov .go,.demo .go,.exc .go{margin-top:auto;padding-top:14px;display:flex;align-items:center;gap:8px;font-weight:700;color:var(--wine2)}
+.ov .go i,.demo .go i,.exc .go i{font-style:normal;transition:transform .3s}
+.ov:hover .go i,.demo:hover .go i,.exc.link:hover .go i{transform:translateX(6px)}
+.ov .big{font-size:26px}
+.demo h3{margin:14px 0 8px}.demo p{color:var(--mute);font-size:15px}
+.exg{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.exc h3{margin:14px 0 8px}.exc>p{font-size:15px}
+.exc .talk{margin-top:14px;padding:12px 14px;border-radius:14px;background:var(--soft);font-size:15px;color:var(--ink)}
+.exc .talk b{display:block;font-size:13px;color:var(--acc);margin-bottom:2px}
+.exc.link{border-color:var(--acc)}
+.edg{display:grid;gap:14px}
+.edc .per{font-size:15px;color:var(--mute)}
+.edc h3{margin:6px 0 4px}
+.edc .maj{font-weight:100;font-size:18px;margin-bottom:10px}
+.edc ul{color:var(--mute);font-size:15px}
+details.all{margin-top:18px}
+details.all summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center;color:var(--wine2)}
+.xph{margin:36px 0 6px;font-size:20px}
+.xpd{color:var(--mute);font-size:15px;margin-top:4px}
+.blk h3 small{font-size:15px;font-weight:100;color:var(--mute);letter-spacing:0}
+.blk.res h3 small{color:var(--mute)}
+.sum p{font-size:18px;line-height:1.6}
+:root[data-theme=dark] :is(.ov,.demo,.exc) .go,:root[data-theme=dark] details.all summary{color:#a9c8ff}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) :is(.ov,.demo,.exc) .go,:root:not([data-theme=light]) details.all summary{color:#a9c8ff}}
+.ovrow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+@media(max-width:1000px){.ovrow{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.ovrow{grid-template-columns:minmax(0,1fr)}}
+.ovc{scroll-snap-align:start;display:flex;flex-direction:column;text-decoration:none;color:var(--ink);background:light-dark(#f6f5f0,#182238);padding:30px 26px 22px}
+.ovc h3{font-size:28px;font-weight:700;color:var(--navy);margin:0 0 14px;line-height:1.2}
+.ovc ul{list-style:none;padding:0;margin:0}
+.ovc li{position:relative;padding-left:18px;font-size:16px;margin-bottom:10px;line-height:1.45}
+.ovc li::before{content:"•";position:absolute;left:2px;color:var(--mute)}
+.ovc li span{display:block;margin-left:-18px;margin-top:4px;color:var(--mute);font-size:15px}
+.ovc p{margin:0 0 10px;font-size:16px;display:flex;gap:10px;line-height:1.45}.ovc p b{flex:none}
+.ovc p b{font-weight:700;color:var(--navy)}.ovc p i{font-style:normal;color:var(--line)}
+.ovp{margin-top:auto;padding-top:22px}
+.ovp>img,.ovp>.cov{display:block;width:100%;height:200px;object-fit:cover;border-radius:20px;border:8px solid var(--card);box-shadow:0 10px 26px rgba(60,84,130,.16);transition:transform .5s cubic-bezier(.2,.7,.2,1);margin:0;box-sizing:border-box}
+.ovc:hover .ovp>img,.ovc:hover .ovp>.cov{transform:translateY(-6px) scale(1.02)}
+:root[data-theme=dark] .ovc h3,:root[data-theme=dark] .ovc p b{color:#a9c8ff}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) :is(.ovc h3,.ovc p b){color:#a9c8ff}}
+.xgrp{margin-top:30px}.xgrp:first-child{margin-top:0}.ch small{font-size:15px;font-weight:100;color:var(--mute)}.xgrp .exc{height:100%;box-sizing:border-box}
+.hwg{margin-top:18px}.hwg .sub span{margin-left:8px;color:var(--acc);font-weight:700;letter-spacing:.04em}.hwg .gal img{object-position:center}
+.xs{position:relative;margin-top:10px}
+.xs::before,.xs::after{content:"";position:absolute;width:300px;height:300px;border-radius:50%;filter:blur(70px);opacity:.35;z-index:0;pointer-events:none}
+.xs::before{background:var(--blue);left:8%;top:30%}.xs::after{background:var(--acc);right:10%;top:10%}
+.xs-track{position:relative;z-index:1;display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;padding:26px calc(50% - min(210px,39vw)) 34px;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.xs-track::-webkit-scrollbar{display:none}
+.xs-card{flex:0 0 min(420px,78vw);scroll-snap-align:center;border-radius:28px;padding:14px 14px 24px;background:color-mix(in srgb,var(--card) 58%,transparent);-webkit-backdrop-filter:blur(16px) saturate(1.4);backdrop-filter:blur(16px) saturate(1.4);border:1px solid color-mix(in srgb,#fff 60%,transparent);box-shadow:0 20px 44px rgba(60,84,130,.16),inset 0 1px 0 rgba(255,255,255,.7);opacity:.5;transform:scale(.9);filter:blur(1.5px);transition:transform .6s cubic-bezier(.2,.7,.2,1),opacity .6s,filter .6s}
+.xs-card.on{opacity:1;transform:none;filter:none}
+.xs-vis{height:230px;border-radius:20px;overflow:hidden;background:var(--soft);position:relative}
+.xs-vis>img{width:100%;height:100%;object-fit:cover;display:block}
+.xs-card h3{text-align:center;font-size:22px;margin:18px 0 10px;display:flex;justify-content:center;gap:10px}
+.xs-card h3 i{font-style:normal;font-weight:100;color:var(--mute)}
+.star{margin:0;text-align:center;font-size:15px;line-height:1.75;color:var(--mute)}
+.star b{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:var(--navy);color:#fffffa;font-size:11px;margin:0 5px 0 8px;vertical-align:1px}
+.star b:first-child{margin-left:0}
+.xv{height:100%;display:flex;flex-direction:column;justify-content:center;gap:12px;padding:22px 24px;box-sizing:border-box;background:linear-gradient(150deg,#e6efff,#fffffa)}
+.xv.chart p{margin:0;display:grid;gap:5px}.xv.chart span{font-size:15px;font-weight:700;color:var(--navy)}
+.xv.chart em{font-style:normal;font-size:12px;color:#fffffa;background:var(--navy);width:var(--w);border-radius:6px;padding:3px 8px;box-sizing:border-box;white-space:nowrap}
+.xv.chart em.b{background:var(--blue)}
+.xv.data{align-items:center;text-align:center;background-color:#fff;background-image:linear-gradient(#dfe6f2 1px,transparent 1px),linear-gradient(90deg,#dfe6f2 1px,transparent 1px);background-size:56px 26px}
+.xv.data b{font-size:40px;color:var(--navy);line-height:1}.xv.data span{font-size:17px;font-weight:700;color:var(--acc)}.xv.data small{color:#6c756c}
+.xv.loc{align-items:center;text-align:center;background:linear-gradient(150deg,#fff1e6,#fffffa)}
+.xv.loc p{margin:0;font-size:34px;display:flex;align-items:center;gap:14px;font-family:"Noto Sans TC",var(--f)}
+.xv.loc s{color:#9aa3b2}.xv.loc i{font-style:normal;color:var(--acc)}.xv.loc b{color:var(--navy)}.xv.loc small{color:#6c756c;font-size:15px}
+.xs-dots{display:flex;justify-content:center;align-items:center;gap:22px;margin-bottom:4px}
+.xs-dots button{width:2px;height:24px;border:0;border-radius:2px;background:var(--mute);opacity:.5;padding:0;cursor:pointer;transition:width .4s,opacity .4s,background .4s}
+.xs-dots button[aria-selected=true]{width:40px;border:2px solid var(--navy);background:transparent;opacity:1;border-radius:10px}
+.xs-arr{position:absolute;z-index:2;top:52%;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:color-mix(in srgb,var(--card) 70%,transparent);backdrop-filter:blur(8px);color:var(--navy);font-size:26px;line-height:1;cursor:pointer}
+.xs-arr.l{left:0}.xs-arr.r{right:0}
+@media(max-width:640px){.xs-arr{display:none}}
+:root[data-theme=dark] .xs-dots button[aria-selected=true]{border-color:#a9c8ff}
+.career .proj .pt{display:none}
+.grid5{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.career{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+@media(max-width:760px){.career{grid-template-columns:minmax(0,1fr)}}
+.pgrid.one{grid-template-columns:minmax(0,1fr)}
+.career>div{scroll-margin-top:72px}
+.ch{font-size:20px;margin-bottom:12px;display:flex;align-items:center;gap:10px;color:var(--wine2)}
+.ch::before{content:"";width:10px;height:10px;border-radius:50%;background:currentColor}
+/* covers */
+.cov{margin:-24px -24px 4px;height:190px;overflow:hidden;border-radius:24px 24px 0 0;background:var(--soft);position:relative}
+.cov img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.proj:hover .cov img{transform:scale(1.06)}
+.cov.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:14px 18px 0;background:linear-gradient(160deg,#e6efff,#c9dbff)}
+.cov.strip img{border-radius:12px 12px 0 0;object-position:top;box-shadow:0 6px 16px rgba(60,84,130,.25)}
+.cov.strip img:nth-child(2){transform:translateY(-6px)}
+.proj:hover .cov.strip img{transform:translateY(-10px)}
+.cov.sheet{background:#fff;background-image:linear-gradient(#dfe6f2 1px,transparent 1px),linear-gradient(90deg,#dfe6f2 1px,transparent 1px);background-size:64px 28px;display:grid;place-items:center}
+.cov.sheet b{font:700 15px var(--f);background:#fffffa;border:2px solid var(--navy);color:var(--navy);border-radius:10px;padding:8px 14px;box-shadow:4px 4px 0 var(--acc)}
+.cov.sheet i{position:absolute;left:0;top:0;height:28px;width:100%;background:rgba(65,147,255,.18);animation:scan 3.2s ease-in-out infinite;font-style:normal}
+@keyframes scan{50%{transform:translateY(160px)}}
+.proj::after{z-index:0;top:auto;bottom:-80px}
+/* galleries */
+.gal{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(var(--gw,180px),1fr))}
+.gal figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
+.gal figure:hover{transform:translateY(-4px) rotate(-.4deg);box-shadow:0 16px 30px rgba(60,84,130,.16)}
+.gal button{display:block;width:100%;padding:0;border:0;background:var(--soft);cursor:zoom-in}
+.gal img{display:block;width:100%;height:var(--gh,220px);object-fit:cover;object-position:top}
+.gal figcaption{font-size:15px;padding:10px 12px;color:var(--mute);line-height:1.45}
+.gal figcaption b{display:block;color:var(--ink);font-size:15px}
+.gal.contain img{object-fit:contain;background:#fff}
+.logos{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.logos figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 14px;display:flex;flex-direction:column;align-items:center;gap:6px}
+.logos img{height:54px;width:auto;display:block}
+.logos figcaption{font:400 13px var(--f);color:#6c756c}
+.sub{font-size:22px;font-weight:100;color:var(--navy);margin:6px 0 12px;letter-spacing:-.01em}
+:root[data-theme=dark] .sub{color:#a9c8ff}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .sub{color:#a9c8ff}}
+/* profile photo */
+.me{display:grid;grid-template-columns:120px minmax(0,1fr);gap:18px;align-items:start}
+.me img{width:120px;height:150px;object-fit:cover;border-radius:18px;border:3px solid var(--navy);box-shadow:6px 6px 0 var(--acc)}
+@media(max-width:420px){.me{grid-template-columns:minmax(0,1fr)}}
+/* lightbox */
+dialog.lb{border:0;padding:0;background:transparent;max-width:min(92vw,1100px);max-height:92vh;overflow:visible}
+dialog.lb::backdrop{background:rgba(10,16,30,.82)}
+dialog.lb img{display:block;max-width:min(92vw,1100px);max-height:82vh;border-radius:14px;margin:0 auto;animation:zin .35s cubic-bezier(.2,.7,.2,1)}
+dialog.lb p{color:#fff;text-align:center;margin-top:10px;font-size:15px}
+dialog.lb .x{position:absolute;top:-14px;right:-14px;width:44px;height:44px;border-radius:50%;border:0;background:#fffffa;color:#2c2c2c;font-size:22px;cursor:pointer}
+@keyframes zin{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.cm{opacity:1;transform:none}html{scroll-behavior:auto}}
+.edl{color:var(--wine2);font-weight:700;text-decoration:none;white-space:nowrap;margin-left:4px}.edl i{font-style:normal;display:inline-block;transition:transform .2s}.edl:hover i{transform:translateX(3px)}
+em.hl{font-style:normal;color:var(--acc)}
+.hero h1{font-size:clamp(52px,8.6vw,96px);line-height:1.02;letter-spacing:-.02em}
+.hero h1 .tagl{display:block;font-size:clamp(18px,2.3vw,27px);font-weight:400;line-height:1.4;letter-spacing:-.01em;margin-bottom:14px;opacity:.92}
+.hero h1 small{font-size:clamp(16px,1.9vw,22px);font-weight:100;letter-spacing:.14em;margin-top:12px}
+@keyframes pgin{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+::view-transition-old(root){animation:vtout .2s ease both}
+::view-transition-new(root){animation:vtin .45s cubic-bezier(.2,.8,.2,1) .05s both}
+body>nav{view-transition-name:topnav}
+@keyframes vtout{to{opacity:0;transform:translateY(-6px)}}
+@keyframes vtin{from{opacity:0;transform:translateY(10px)}}
+main,#cases,#contact{transition:opacity .18s ease,transform .18s ease}
+body.pg-out main,body.pg-out #cases,body.pg-out #contact{opacity:0;transform:translateY(-6px)}
+body.pg-in main,body.pg-in #cases,body.pg-in #contact{animation:pgin .45s cubic-bezier(.2,.8,.2,1) both}
+@media(prefers-reduced-motion:reduce){::view-transition-old(root),::view-transition-new(root){animation:none}}
+.home>[data-pg]{display:none}
+.home[data-page=home]>[data-pg=home],.home[data-page=edu]>[data-pg=edu],.home[data-page=demo]>[data-pg=demo],.home[data-page=extra]>[data-pg=extra],.home[data-page=skills]>[data-pg=skills]{display:block}
+.pager{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px;max-width:1180px;margin:24px auto 0;padding-block:36px 64px;border-top:1px solid var(--line);position:static;background:none;color:inherit}
+.pager .pl{display:flex;align-items:center;gap:14px;min-height:48px;text-decoration:none;color:var(--wine2);width:max-content}
+.pager .pl.nx{grid-column:3;justify-self:end;flex-direction:row-reverse;text-align:right}
+.pager .pl i{flex:0 0 48px;height:48px;border-radius:50%;border:1.5px solid currentColor;display:grid;place-items:center;font-style:normal;font-size:19px;transition:background .25s,color .25s,transform .3s cubic-bezier(.2,.8,.2,1)}
+.pager .pl:hover i,.pager .pl:focus-visible i{background:var(--wine2);color:#fffffa}
+.pager .pl.pv:hover i{transform:translateX(-4px)}.pager .pl.nx:hover i{transform:translateX(4px)}
+.pager .pl small{display:block;font-size:13px;letter-spacing:.14em;color:var(--mute);font-weight:400;line-height:1.3}
+.pager .pl b{display:block;font-size:19px;line-height:1.35;word-break:keep-all}
+.pgdots{grid-column:2;display:flex;gap:8px;align-items:center}
+.pgdots a{display:block;width:8px;height:8px;padding:10px 0;background:var(--line);background-clip:content-box;border-radius:99px;transition:width .35s cubic-bezier(.2,.8,.2,1),background-color .35s}
+.pgdots a[aria-current]{width:28px;background-color:var(--wine2)}
+@media(max-width:560px){.pager{gap:10px}.pager .pl small{display:none}.pager .pl b{font-size:16px}.pager .pl i{flex-basis:42px;height:42px}.pgdots{gap:5px}}
+nav .links a[aria-current=page]{background:rgba(255,255,255,.16);border-radius:99px}
+@media(max-width:1100px){nav .links{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;max-width:calc(100vw - 190px)}}@media(max-width:640px){nav .links{max-width:64vw}nav .links::-webkit-scrollbar{display:none}nav .links a:nth-child(n+3){display:inline-flex}nav .links a{white-space:nowrap}}
+.sk4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+@media(max-width:980px){.sk4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.sk4{grid-template-columns:1fr}}
+.skc{display:flex;flex-direction:column;gap:14px;text-align:center;border-top:4px solid var(--blue);padding-top:26px}
+.skc h3{font-size:20px;color:var(--blue);word-break:keep-all}
+.skc p{font-weight:400;line-height:1.55;word-break:keep-all}
+.skl{margin-top:auto;display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding-top:8px}
+.skl a{display:inline-flex;align-items:center;gap:4px;min-height:40px;padding:0 14px;border-radius:99px;background:var(--soft);color:var(--wine2);font-weight:700;font-size:15px;text-decoration:none;white-space:nowrap;transition:transform .2s}
+.skl a:hover{transform:translateY(-2px)}.skl a i{font-style:normal}
+nav .links a[aria-current=page]{background:#fffffa;color:var(--wine);border-radius:99px;font-weight:700;opacity:1}
+nav .links a{transition:background .2s,color .2s}
+nav b{flex:none;white-space:nowrap}nav .links a{flex:none}nav .links{position:relative}
+.band p,.band li{line-height:1.75}
+.xs-card.skc{border-top:1px solid color-mix(in srgb,#fff 60%,transparent);padding:40px 28px 30px;gap:16px;min-height:300px}
+.xs-card.skc h3{display:block;margin:0 0 6px;font-size:23px}
+.xs-card.skc p{font-size:18px;margin:0}
+.xs-card.skc .skl{padding-top:14px}
+.pager .pl,.pager .pl span{white-space:nowrap;word-break:keep-all}
+.pager .pl span{display:inline-flex;align-items:baseline;gap:10px}
+.pager .pl small{display:inline;letter-spacing:.04em;font-size:15px}
+.pager .pl b{display:inline}
+.pager .pl.nx span{flex-direction:row}
+@media(max-width:560px){.pager .pl small{display:none}.pager .pl b{font-size:15px}.pager{gap:8px}.pager .pl{gap:8px}.pgdots a{width:6px}.pgdots a[aria-current]{width:18px}}
+.pager .pl,.pager .pl:hover,.pager .pl:focus-visible{padding:0;opacity:1;background:none;border-radius:0;font-size:inherit}
+.evl{list-style:none;margin:18px 0 0;padding:0}.evl li{display:flex;gap:16px;align-items:baseline;padding:11px 0;border-bottom:1px solid var(--line);font-size:16px;line-height:1.5;word-break:keep-all}.evl li:last-child{border-bottom:0}.evl b{flex:0 0 118px;color:var(--wine2);font-weight:700;font-variant-numeric:tabular-nums}@media(max-width:560px){.evl li{flex-direction:column;gap:2px}.evl b{flex:none}}
+</style>
+</head>
+<body>
+<nav>
+  <b>양선아<span>portfolio</span></b>
+  <div class="links">
+    <a href="#overview">소개</a><a href="#edu">학력</a><a href="#skills">핵심 역량</a><a href="#demo">P.CALM 제안</a><a href="#extra">기타 경험</a><a href="#contact">연락처</a>
+  </div>
+</nav>
+
+<main class="home" data-page="home">
+<header class="hero band" id="top" data-pg="home">
+  <div class="wrap">
+    <div>
+      <p class="who rise">P.CALM 대만·홍콩 인플루언서 마케터</p>
+      <h1 class="rise d1"><span class="tagl">팔로워 수보다 실제 반응을 읽는,<br>대만·홍콩 인플루언서 마케터</span>양선아<small>YANG SHAN TZU</small></h1>
+      <p class="lead rise d2">대만 원어민으로서 한국 브랜드의 메시지를 대만 소비자의 언어로 현지화하고, 한·대만 소비자 조사로 시장별 반응 차이를 직접 확인했습니다. Photoshop·Illustrator·Premiere Pro로 콘텐츠를 만들고 Excel로 섭외·발행 일정을 관리하며, 캠페인 전 과정을 책임지겠습니다.</p>
+      <div class="chips rise d3"><span class="chip">대만 국적</span><span class="chip">서강대 신문방송학 석사</span><span class="chip">TOPIK 6급</span><span class="chip">번체 원어민 · 간체 업무 가능</span><span class="chip">D-10</span></div>
+      <div class="stats rise d4">
+        <div class="stat"><div class="n" data-to="11" data-suf="명">11명</div><div class="l">홍콩·중국 KOL 선별·섭외·계약·관리</div></div>
+        <div class="stat"><div class="n" data-to="2024" data-suf="명">2,024명</div><div class="l">페이스북 페이지 신규 개설, 0명에서 시작해 확보한 팔로워</div></div>
+        <div class="stat"><div class="n" data-to="332" data-suf="명">332명</div><div class="l">한·대만 20대 소비자 반응 조사</div></div>
+      </div>
+    </div>
+    <div class="stage" aria-label="인플루언서 후기 게시물 예시 그림">
+      <div class="glow"></div>
+      <div class="phone">
+        <div class="screen">
+          <div class="ph-top"><div class="av"></div><div><b>KOC · 대만</b><span>4주 사용 후기 · 협찬</span></div></div>
+          <div class="shot" id="shot" data-full="img/pcalm-1.jpg" data-cap="P.CALM ACTIVE PDRN 50,000PPM 광고 이미지"><img src="img/pcalm-1.jpg" alt="P.CALM ACTIVE PDRN 50,000PPM 광고 이미지" class="on" decoding="async"><img src="img/pcalm-2.jpg" alt="P.CALM 약국 입점 프로모션 이미지" decoding="async"><img src="img/pcalm-3.jpg" alt="P.CALM 약국 한정 세트 이미지" decoding="async"><img src="img/pcalm-4.jpg" alt="P.CALM ACTIVE PDRN 50,000PPM 크림 제품 이미지" decoding="async"><img src="img/pcalm-5.jpg" alt="P.CALM ACTIVE RETINOID 3,000PPM 크림 제품 이미지" decoding="async"><img src="img/pcalm-6.jpg" alt="P.CALM ACTIVE UREA 70,000PPM 크림 제품 이미지" decoding="async"><span class="cnt" id="shotN">1/6</span><div class="dots" id="shotDots"></div></div>
+          <p class="cap">痘痘走了，痘印還賴著不走？</p>
+          <div class="likes"><span><span class="heart">♥</span> <span id="lk">1,284</span></span><span>저장 312</span><span>공유 87</span></div>
+          <div class="cmts"><div class="cm">求連結</div><div class="cm">+1</div><div class="cm">已下單！</div></div>
+        </div>
+      </div>
+      <div class="float f1"><b>ER 상위 20%</b>KOL 전환 후보</div>
+      <div class="float f2"><b>求連結 · 已下單</b>구매 의도 댓글</div>
+      <div class="float f3"><b>KOC 30 → KOL 3~5</b>대만 제안</div>
+    </div>
+  </div>
+  <p class="note" style="color:var(--on);opacity:.6;max-width:1240px;margin:18px auto 0">게시물 이미지는 P.CALM 약국 제품 이미지이며, 수치는 화면 연출용입니다.</p>
+</header>
+
+<section class="band" id="overview" data-pg="home">
+  <div class="wrap">
+    <div class="head"><h2>포트폴리오 구성</h2><p>학력 · 핵심 역량 · P.CALM 제안 · 기타 경험. 카드를 누르면 해당 영역으로 이동합니다.</p></div>
+    <div class="ovrow"><a class="card ovc" href="#edu"><h3>학력</h3><div class="ovb"><ul><li>서강대학교 대학원 - 석사</li><li>Shih Hsin University - 학사</li></ul></div><div class="ovp"><img src="img/thesis-talk.jpg" alt="" loading="lazy" style="object-position:center 30%"></div></a><a class="card ovc" href="#skills"><h3>핵심 역량</h3><div class="ovb"><ul><li>인플루언서 마케팅</li><li>콘텐츠 현지화</li><li>SNS 운영·콘텐츠 제작</li><li>성과 분석·일정 관리</li></ul></div><div class="ovp"><div class="cov strip"><img src="img/kol-weibo.jpg" alt="" loading="lazy"><img src="img/kol-facebook.jpg" alt="" loading="lazy"><img src="img/kol-instagram.jpg" alt="" loading="lazy"></div></div></a><a class="card ovc" href="#demo"><h3>P.CALM 제안</h3><div class="ovb"><ul><li>시장 분석</li><li>시장별 캠페인 구조</li><li>인플루언서 선별 예시</li><li>성과 측정 루프</li></ul></div><div class="ovp"><img src="img/pcalm-1.jpg" alt="" loading="lazy"></div></a><a class="card ovc" href="#extra"><h3>기타 경험</h3><div class="ovb"><p><b>분석</b><i>|</i><span>석사 논문 · SPSS 분석</span></p><p><b>시각</b><i>|</i><span>평면·전시 디자인 (Shalom! Israel, Howz)</span></p><p><b>기술</b><i>|</i><span>AI 활용 설문 현지화</span></p></div><div class="ovp"><img src="img/hw-magazine.jpg" alt="" loading="lazy"></div></a></div></div>
+  </div>
+</section>
+
+<section class="band" id="edu" data-pg="edu">
+  <div class="wrap two">
+    <div>
+      <div class="head"><h2>학력</h2></div><div class="edg"><div class="card edc"><span class="per">2023.09 - 2026.02</span><h3>서강대학교 일반대학원 신문방송학과 석사</h3><p class="maj">전략커뮤니케이션 전공 · GPA 3.91/4.3</p><ul><li>글로벌 장학생 (2023.09 - 2025.08)</li><li>신문방송학과 성적우수장학생 (2024.03 - 2025.08)</li><li>학위 논문: 한국과 대만 기업의 CSR과 CSA 효과 비교 연구</li><li>외국인 유학생 멘토·TA (2025.03 - 2026.02)</li></ul></div><div class="card edc"><span class="per">2021.09 - 2023.02</span><h3>연세대학교 한국어학당</h3><p class="maj">한국어 과정</p><ul><li>TOPIK 6급</li><li>한국이민영주적격시험 합격</li></ul></div><div class="card edc"><span class="per">2015.09 - 2019.06</span><h3>Taiwan Shih Hsin University 학사</h3><p class="maj">광고홍보학 (Public Relations and Advertising) · GPA 88/100</p><ul><li>연구보조원 (2017.07 - 2019.07)</li><li>Shalom! Israel 온·오프라인 통합 캠페인 (2018.11 - 2019.05) <a class="edl" href="#project-2">상세보기 <i>→</i></a></li><li>2019 MCEI Taipei 마케팅 커뮤니케이션 우수상 (팀 수상)</li></ul></div></div>
+    </div>
+    <div style="display:grid;gap:16px;align-content:start">
+      <div class="card"><h3 style="margin-bottom:14px">기본 정보</h3><div class="me"><img src="img/profile.jpg" alt="양선아 프로필 사진" loading="lazy"><div class="kv"><span>국적</span><b>대만</b><span>비자</span><b>D-10</b><span>한국어</span><b>TOPIK 6급, 한국이민영주적격시험 합격</b><span>중국어</span><b>번체 Native · 간체 업무 가능</b></div></div></div>
+      <div class="card"><h3 style="margin-bottom:14px">도구</h3><div class="pills" id="tools"></div></div>
+    </div>
+  </div>
+  <div class="wrap"><details class="all"><summary>전체 이력 보기</summary><div class="tl" id="tl"></div></details></div>
+</section>
+
+<section class="band" id="skills" data-pg="skills">
+  <div class="wrap">
+    <div class="head"><h2>핵심 역량</h2></div>
+    <div class="xs"><div class="xs-dots" role="tablist" aria-label="핵심 역량 넘기기"></div><button type="button" class="xs-arr l" aria-label="이전">‹</button><button type="button" class="xs-arr r" aria-label="다음">›</button><div class="xs-track"><article class="xs-card skc"><h3>인플루언서 마케팅</h3><p>홍콩·중국 KOL 11명<br>발굴·선별·계약</p><p>반응률·댓글 진정성<br>기준 선별</p><div class="skl"><a href="#project-1">Earnest IMC <i>→</i></a><a href="#demo">P.CALM 제안 <i>→</i></a></div></article><article class="xs-card skc"><h3>콘텐츠 현지화</h3><p>대만 국적·TOPIK 6급<br>번체 원어민·간체 업무 가능</p><p>연구 설문 조사<br>현지화</p><div class="skl"><a href="#extra">석사 논문 <i>→</i></a><a href="#pcalm-plan">KOC 브리프 <i>→</i></a></div></article><article class="xs-card skc"><h3>SNS 운영·콘텐츠 제작</h3><p>페이스북 팔로워<br>0 → 2,024명</p><p>주 3회 콘텐츠·디자인<br>영상 편집 등</p><div class="skl"><a href="#project-2">Shalom! Israel <i>→</i></a></div></article><article class="xs-card skc"><h3>성과 분석·일정 관리</h3><p>게시물 반응 분석 →<br>게시 타이밍 개선 제안</p><p>공사 4건 동시 진행<br>SPSS 332명 데이터 분석</p><div class="skl"><a href="#project-2">Shalom! Israel <i>→</i></a><a href="#project-3">YongYe <i>→</i></a><a href="#extra">석사 논문 <i>→</i></a></div></article></div></div>
+  </div>
+</section>
+
+
+<section class="band" id="demo" data-pg="demo">
+  <div class="wrap">
+    <div class="head"><h2>P.CALM 제안</h2><p>공개 자료로 직접 만든 P.CALM 대만·홍콩 인플루언서 캠페인 제안입니다. 데모마다 용도를 한 줄로 정리했습니다.</p></div>
+    <div class="grid4"><a class="card demo" href="#pcalm-market"><span class="tag">Demo</span><h3>시장 분석</h3><p>대만·홍콩 소비자·플랫폼·경쟁사·P.CALM 현황을 한 화면에서 비교</p><div class="go">상세보기 <i>→</i></div></a><a class="card demo" href="#pcalm-plan"><span class="tag">Demo</span><h3>시장별 캠페인 구조</h3><p>대만 3개월·홍콩 4개월 캠페인 단계와 핵심 메시지 설계</p><div class="go">상세보기 <i>→</i></div></a><a class="card demo" href="#pcalm-kol"><span class="tag">Demo</span><h3>인플루언서 선별 예시</h3><p>익명 후보를 반응률과 댓글의 질로 비교한 선별 카드</p><div class="go">상세보기 <i>→</i></div></a><a class="card demo" href="#pcalm-loop"><span class="tag">Demo</span><h3>성과 측정 루프</h3><p>조회 → 클릭 → 주문 지표로 끊긴 단계를 찾는 주간·월간 보고 구조</p><div class="go">상세보기 <i>→</i></div></a></div>
+  </div>
+</section>
+
+<section class="band pcalm" id="pcalm" data-pg="demo">
+  <div class="wrap">
+    <div class="head"><h2>P.CALM 대만·홍콩 제안</h2><p>공개 자료 기반 개인 제안입니다. 같은 약국 RX라도 시장별로 소구 포인트가 다릅니다.</p></div>
+    <div class="mkt" id="pcalm-market">
+      <div class="mk"><h3>Consumer</h3><p>대만 · <em>76.8%</em> 여드름·피지 고민 지속 (30~49세 중심)</p><p>홍콩 · <em>97%</em> 여드름 경험 (n=113)</p></div>
+      <div class="mk"><h3>Platform</h3><p>대만 · Threads <em>895만</em> · 월 게시물 2년간 약 21배</p><p>홍콩 · YouTube 654만 · IG 400만 · TikTok 철수 → 샤오홍슈</p></div>
+      <div class="mk"><h3>Competition</h3><p>대만 · Dr.Reju-All: 공구·여행 하울 중심, 건조 피부 소구</p><p>홍콩 · SKINTIFIC: 셀럽·팝업·할인 중심 대형 예산</p></div>
+      <div class="mk"><h3>P.CALM</h3><p>대만 · RX 3종 누적 판매 약 <em>170개</em> → 인지도 구축 단계</p><p>홍콩 · 2026.11 계정 개설 · RX 3종 리뷰 <em>543건</em> (공식몰)</p></div>
+    </div>
+
+    <div class="tabs" role="tablist" aria-label="시장 선택" id="pcalm-plan">
+      <button class="tab" role="tab" id="t-tw" aria-selected="true" aria-controls="plan">대만 · 3개월</button>
+      <button class="tab" role="tab" id="t-hk" aria-selected="false" aria-controls="plan">홍콩 · 4개월</button>
+    </div>
+    <div class="plan" id="plan" role="tabpanel"></div>
+
+    <h3 style="margin-top:44px;font-size:24px" id="pcalm-kol">인플루언서 선별 (익명 예시)</h3>
+    <p style="opacity:.8;margin-top:6px">KOL = 공구, KOC = 체험 후기. 팔로워 수가 아닌 역할 기준입니다.</p>
+    <div class="kol" id="kol"></div>
+    <div class="diag" style="margin-top:14px">
+      <div class="dg"><b>Native Check</b><br>대만: 댓글이 실제 대만 말투·대화형인지 (봇·중국 계정 구분) · 피부 고민을 본인 경험으로 말하는지 (업자식 문체 제외)<br>홍콩: 광둥어 댓글 비중 · 현지 거주 여부 확인</div>
+      <div class="dg"><b>Exclusion</b><br>의료인 신분 추천 (화장품 광고 규정 리스크) · 링크 유도형 공구 계정 (최근 ER 0%) · 중국 용어·간체 위주 계정 (대만 팔로워 반감)</div>
+    </div>
+
+    <h3 style="margin-top:44px;font-size:24px" id="pcalm-loop">조회 → 클릭 → 주문, 끊긴 단계를 찾습니다</h3>
+    <div class="loop" id="loop">
+      <div class="lp"><h3>Measure</h3><p>관심: 조회수·ER·저장·공유<br>유입: 링크 클릭·쿠폰 사용<br>구매: 주문 수 · 효율: CPO</p></div>
+      <div class="lp"><h3>Diagnose</h3><p>1~2주 지표 수집 (Google Sheets) → 4주 지표 조합 진단 → 브리프·혜택 수정 · 다음 회차: 상위 콘텐츠 유형 반복, 하위 교체</p></div>
+      <div class="lp"><h3>Apply</h3><p>ER 상위 20% KOC 댓글 질문 → 다음 브리프 FAQ 반영</p></div>
+      <div class="lp"><h3>Report</h3><p>주간: 인플루언서별 조회·ER·클릭·주문 비교<br>월간: 시장별 상위 콘텐츠·예산 효율</p></div>
+    </div>
+    <div class="diag">
+      <div class="dg"><b>조회 ↑ 클릭 ↓</b> → 첫 3초 훅·고정 댓글 CTA 수정</div>
+      <div class="dg"><b>클릭 ↑ 주문 ↓</b> → 혜택·쿠폰·상품 페이지 점검</div>
+      <div class="dg"><b>ER ↑ 조회 ↓</b> → 충성 팔로워형 · KOL 공구 후보</div>
+      <div class="dg"><b>조회 ↑ ER ↓</b> → 노출형 · 단가 재협상 또는 제외</div>
+    </div>
+    <p class="src">출처: DataReportal Digital 2027(광고 도달 기준) · udn×QSearch(2026) · 대만피부미용외과의학회(2026.04) · 홍콩피부건강기금(2025.06, n=113) · 각 브랜드 공식몰·Shopee·SNS(2026.12.14 기준). 인플루언서 수치는 2026.12.22 공개 데이터 기준 (제외 기준은 12.09) · 중앙값 = YouTube 최근 20개. 효능 문구는 각 시장 광고 규정 확인 후 확정.</p>
+  </div>
+</section>
+
+<section class="band" id="extra" data-pg="extra">
+  <div class="wrap">
+    <div class="head"><h2>기타 경험</h2><p>정규직·인턴 경험과 P.CALM 제안 외에 분석, 시각 표현, 기술 활용 면에서 쌓아 온 작업입니다. 면접에서 더 이야기할 수 있는 주제입니다.</p></div>
+    <div class="xs"><div class="xs-dots" id="xsDots" role="tablist" aria-label="기타 경험 넘기기"></div><button type="button" class="xs-arr l" id="xsPrev" aria-label="이전">‹</button><button type="button" class="xs-arr r" id="xsNext" aria-label="다음">›</button><div class="xs-track" id="xsTrack"><article class="xs-card"><div class="xs-vis"><div class="xv chart"><p><span>한국 · 구전 의도</span><em style="--w:51%">CSR 3.60</em><em class="b" style="--w:41%">CSA 2.86</em></p><p><span>대만 · 혁신성</span><em style="--w:68%">CSR 4.74</em><em class="b" style="--w:73%">CSA 5.13</em></p></div></div><h3>분석<i>|</i>석사 논문</h3><p class="star">같은 기업 메시지에 대한 한·대만 20대의 반응 차이를 검증하고자 2×2 실험을 설계하고 332명 데이터를 SPSS로 분석해 2025 한국PR학회 발표</p></article><article class="xs-card"><div class="xs-vis"><div class="xv data"><b>SPSS</b><span>n = 1,130 · n = 484</span><small>연구보조원 · 2017.07 - 2019.07</small></div></div><h3>분석<i>|</i>SPSS 데이터 분석</h3><p class="star">대만 국가과학기술위원회 지원 연구 2건의 연구보조원으로 설문 데이터 SPSS 분석과 연구 결과 정리, 실험 자극물 제작 담당</p></article><article class="xs-card"><div class="xs-vis"><img src="img/sh-backwall.jpg" alt="Shalom! Israel 전시 백월" loading="lazy"></div><h3>시각<i>|</i>Shalom! Israel 캠페인 디자인</h3><p class="star">인지도가 낮은 1인 기업 캠페인에서 페이스북 주 3회 그래픽과 행사 백월·부스 배너를 제작해 팔로워 0 → 2,024명 확보, MCEI 우수상 (팀 수상)</p></article><article class="xs-card"><div class="xs-vis"><img src="img/hw-webposter.jpg" alt="K-Health 미래프로젝트 웹 포스터" loading="lazy"></div><h3>시각<i>|</i>K-Health 홍보물 디자인</h3><p class="star">K-Health 미래프로젝트 제안용 포스터·매거진 표지·웹 배너·백월을 3일 안에 단독 제작, 제안 선정 후 실제 홍보에 사용</p></article><article class="xs-card"><div class="xs-vis"><div class="xv loc"><p><s>紐帶感</s><i>→</i><b>歸屬感</b></p><small>사회적 유대감 문항 · 대만 20대 표현</small></div></div><h3>기술<i>|</i>AI 활용 설문 현지화</h3><p class="star">직역 시 어색한 설문 문항을 대만 20대 어감에 맞추고자 Claude로 다듬은 뒤 원어민 검수와 지도교수 검토를 거쳐 332명 조사에 반영</p></article></div></div>
+  </div>
+</section>
+
+<nav class="pager band" id="pager" aria-label="페이지 이동"></nav>
+</main>
+
+<div id="cases"></div>
+
+<footer class="band" id="contact">
+  <div class="wrap">
+    <h2>thank you</h2>
+    <p style="margin-top:12px;opacity:.85;font-size:18px">대만·홍콩 소비자의 실제 반응으로 캠페인을 설계하겠습니다.</p>
+    <div class="ct">
+      <span>heysoda0311@naver.com</span><button class="copy" id="cp">이메일 복사</button><span>010-2906-6772</span>
+    </div>
+  </div>
+</footer>
+
+<dialog class="lb" id="lb" aria-label="이미지 크게 보기"><button type="button" class="x" aria-label="닫기">×</button><img src="" alt=""><p></p></dialog>
+<script>
+{
+const P=[
+{id:"project-1",n:"인턴",org:"Earnest IMC · IMC 마케팅 인턴",t:"대만 의료관광 체험단 및 관광 홍보 프로젝트",k:"11명",ks:"홍콩·중국 KOL 섭외·위탁 계약 (홍콩 5명·중국 6명)",per:"2018.10 - 2018.12",role:"인플루언서 선별·섭외·계약·관리",c:50,
+grp:"intern",
+out:["홍콩·중국 인플루언서 11명 섭외·위탁 계약 체결, 클리닉 4곳 맞춤 체험 콘텐츠 계약 확보","대만 의료미용 클리닉의 중화권 홍보 체험단 프로젝트 (IMC 마케팅 인턴), 후보 선별부터 브리프 전달·발행 관리까지 담당","사용 도구: Excel(후보 리스트·발행 일정 관리), Word(브리프 작성)"],
+pro:["중화권(홍콩·중국) 소비자의 대만 의료미용 클리닉 인지도 부족","클리닉 4곳·시술별로 상이한 콘텐츠 요건과 발행 시점","해외 인플루언서 11명의 입국·시술·발행 일정 동시 관리 필요"],
+sol:["게시물별 좋아요·댓글 수·댓글 진정성 기준으로 후보 약 50명 검토 후 선별","인플루언서 연락·조건 협의 및 위탁 계약 체결","콘텐츠 요건 계약 반영: 의사 인터뷰, 시술 전후 체험기, 현장 라이브","발행 조건 반영: 클리닉별 일정(시술 후 1주~1년), 5개 이상 플랫폼","인플루언서별 브리프 전달 및 발행 일정 추적"],
+res:["<em class='hl'>홍콩·중국 KOL 11명</em> 섭외·위탁 계약 체결 (홍콩 5명·중국 6명)","<em class='hl'>클리닉 4곳</em> 맞춤 체험 콘텐츠 계약 (의사 인터뷰·체험기·현장 라이브)","1인당 최소 2편, 5개 이상 플랫폼 발행 구조 확보","목표 조회수(1인당 홍콩 50만·중국 100만) 계약 조건 반영"],
+ins:["팔로워 규모보다 실제 참여의 질이 선정 기준","댓글 진정성까지 확인해야 허수 영향력 배제 가능"],
+viz:"funnel",note:"캠페인 성과 측정은 인턴 종료 후 진행"},
+{id:"project-2",n:"팀 캠페인",org:"Nazareth 국제 컨설팅 회사 · 10인 팀",t:"Shalom! Israel 온·오프라인 통합 캠페인",k:"2,024명",ks:"신규 페이스북 페이지 팔로워 · 2019 MCEI Taipei 우수상 (팀 수상)",per:"2018.11 - 2019.05",role:"디자인·SNS 운영, 행사 현장 지원",c:35,
+grp:"extra",
+out:["신규 페이스북 페이지 팔로워 2,024명 확보, 2019 MCEI Taipei 마케팅 커뮤니케이션 우수상(팀 수상)","Nazareth 국제 컨설팅 회사 온·오프라인 통합 캠페인 (10인 팀), 페이스북 페이지 운영 및 디자인 담당","사용 도구: Facebook·LINE@, Photoshop·Illustrator, Premiere Pro"],
+pro:["1인 기업으로 낮은 브랜드 인지도, 기억하기 어려운 회사명","이스라엘에 대한 일반 소비자의 낮은 이해도"],
+sol:["단계별 전략: 초기 '교육'(교회 순회 행사·이스라엘 유학 경험 워크숍) → 중·후기 '문화'(유월절 체험전·문화 전시)","대표 캐릭터 '애니(Anny)' 중심의 페이스북 페이지 개설 및 주 3회 콘텐츠 발행","사전 예고 → 현장 참여 → 사후 경품 이벤트의 온·오프라인 연계 구조 설계 (본인 관찰 기반 제안)","Vlog 제작으로 브랜드 친밀감 강화"],
+res:["캠페인 연계 이스라엘 여행 패키지 2회 출발","오프라인 행사 5회 진행, 누적 <em class='hl'>도달 1만 3천여 명</em>, 참여 1,263명, 대만 온라인 뉴스 보도 3건","페이스북 페이지 신규 개설 후 <em class='hl'>팔로워 2,024명 확보</em> (경쟁사 추월)","<em class='hl'>2019 MCEI Taipei 마케팅 커뮤니케이션 우수상 (팀 수상)</em>"],
+ins:["행사 직전 게시물의 반응이 가장 높음 → 게시 타이밍을 행사 일정에 맞춰 온라인 관심을 오프라인 참여로 연결"],
+viz:"nums2"},
+{id:"project-3",n:"정규직",org:"YongYe Construction Co., Ltd. · 공공 공사 PM",t:"다중 프로젝트 일정·협력사 관리 체계 구축",k:"30분+ → 3분",ks:"종이 문서 1건 조회 시간 (Google Sheets 색인 구축) · 입찰 4건 전건 수주",per:"2019.06 - 2021.12",role:"공공 공사 PM",c:50,
+grp:"full",
+out:["공공 입찰 제안서 작성 참여 · 공사 4건 동시 진행 (총 계약 규모 약 25억 원)"],
+pro:["공공 공사 4건(총 계약 규모 약 25억 원)의 협력업체·관공서 일정 동시 관리 필요","종이 공사 문서 분산 보관, 문서 1건 조회에 30분 이상 소요","동일 공종 협력업체 2곳의 같은 날 같은 현장 투입으로 일정 충돌 발생"],
+sol:["문서명·보관 위치 기반 Google Sheets 색인 구축, 온라인 검색 체계 마련","Excel VLOOKUP·HLOOKUP 기반 일정 관리 시트 구축","일정 충돌 시 회사 승인 하에 대체 현장 배정, 손실 보상 및 후속 공사 약속으로 조율","입찰 제안서 작성 참여, 일정·예산 Excel 관리"],
+res:["<em class='hl'>공공 입찰 4건 전건 수주</em>","문서 조회 시간 <em class='hl'>30분 이상 → 3분 이내</em> 단축, 다수 인원 동시 조회 가능","일정 보고 자료 작성 <em class='hl'>5분 이내</em>"],
+ins:["반복 업무 체계화로 팀 전체 시간 절감 → 인플루언서 후보·발행 일정 관리 시트에 적용 가능","일정 충돌 시 양측 손실을 함께 고려한 대안 제시가 파트너 협력 유지의 핵심"],
+viz:"time"}
+];
+const li=a=>a.map(x=>"<li>"+x+"</li>").join("");
+const bar=(lab,pct,txt,cls)=>'<div class="fr"><span>'+lab+'</span><div class="bar"><i class="'+(cls||"")+'" data-w="'+pct+'">'+txt+'</i></div></div>';
+const V={
+funnel:'<div class="card wide"><h3 style="margin-bottom:16px">후보 약 50명에서 11명을 고른 과정</h3><div class="funnel">'+bar("후보 검토",100,"약 50명","w")+bar("최종 계약",22,"11명")+bar("홍콩",10,"5명")+bar("중국",12,"6명")+'</div><div class="pills" style="margin-top:18px"><span class="tag">웨이보</span><span class="tag">페이스북</span><span class="tag">인스타그램</span><span class="tag">의사 인터뷰 · 여행기</span><span class="tag">시술 전후 비교 체험기</span><span class="tag">현장 체크인 · 라이브</span></div><p class="note">트렌드 코스 Brief, 배포 기획, 촬영 프레임워크 단독 작성</p></div>',
+nums2:'<div class="wide nums"><div class="num"><b data-to="2024">2,024</b><span>페이스북 팔로워 (0명에서 시작)</span></div><div class="num"><b data-to="13000" data-suf="+">13,000+</b><span>오프라인 누적 도달</span></div><div class="num"><b data-to="1263">1,263</b><span>행사 참여</span></div><div class="num"><b data-to="5" data-suf="회">5회</b><span>오프라인 행사</span></div><div class="num"><b data-to="3" data-suf="건">3건</b><span>대만 온라인 뉴스 보도</span></div></div>',
+time:'<div class="card wide"><h3 style="margin-bottom:16px">문서 1건 조회 시간</h3><div class="funnel">'+bar("이전",100,"30분+","w")+bar("색인 구축 후",10,"3분")+'</div><div class="nums" style="margin-top:18px"><div class="num"><b>4건</b><span>공공 입찰 · 전건 수주</span></div><div class="num"><b>약 25억 원</b><span>공사 4건 총 계약 규모</span></div><div class="num"><b>5분 이내</b><span>일정 보고 자료 작성</span></div></div></div>',
+chart:'<div class="card wide"><h3 style="margin-bottom:6px">같은 메시지, 나라마다 다른 반응</h3><p class="note" style="margin:0 0 14px">메시지 유형별 평균 점수 · 7점 만점</p><div class="legend" style="margin-bottom:14px"><span><i style="background:var(--wine2)"></i>기업 사회적 책임(CSR)</span><span><i style="background:var(--acc)"></i>기업 사회적 입장 표명(CSA)</span></div><div class="chart" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr));display:grid">'+
+[["한국 · 온라인 구전 의도",3.60,2.86,"기업 사회적 책임 ↑",1],["대만 · 온라인 구전 의도",4.13,4.15,"유의미한 차이 없음",0],["한국 · 혁신성",4.36,4.43,"유의미한 차이 없음",0],["대만 · 혁신성",4.74,5.13,"기업 사회적 입장 표명 ↑",1]].map(g=>'<div class="cg"><h4>'+g[0]+'</h4><div class="row"><span>CSR</span><div class="bar"><i class="w" data-w="'+(g[1]/7*100).toFixed(1)+'">'+g[1].toFixed(2)+'</i></div></div><div class="row"><span>CSA</span><div class="bar"><i data-w="'+(g[2]/7*100).toFixed(1)+'">'+g[2].toFixed(2)+'</i></div></div><div class="verdict'+(g[4]?"":" no")+'">'+g[3]+'</div></div>').join("")+'</div></div>'
+};
+const COV={"project-1":'<div class="cov strip"><img src="img/kol-weibo.jpg" alt="" loading="lazy"><img src="img/kol-facebook.jpg" alt="" loading="lazy"><img src="img/kol-instagram.jpg" alt="" loading="lazy"></div>',
+"project-3":'<div class="cov sheet"><i></i><b>공사 4건 · 총 약 25억 원</b></div>'};
+const fig=(f,t,c)=>'<figure><button type="button" data-full="img/'+f+'.jpg" data-cap="'+t+(c?' · '+c:'')+'"><img src="img/'+f+'.jpg" alt="'+t+'" loading="lazy"></button><figcaption><b>'+t+'</b>'+(c||'')+'</figcaption></figure>';
+const logo=(f,t)=>'<figure><img src="img/'+f+'.jpg" alt="'+t+' 로고" loading="lazy"><figcaption>'+t+'</figcaption></figure>';
+const G={"project-1":'<div class="card wide"><p class="sub">KOL 발행 게시물</p><div class="gal" style="--gw:170px;--gh:340px">'+fig("kol-weibo","Weibo","Shangli Aesthetics × 我是雯雯张")+fig("kol-facebook","Facebook","20skin Clinic × Natalie Chu")+fig("kol-instagram","Instagram","Mojelim Hair Surgery × feifeiblue")+'</div><p class="sub" style="margin-top:24px">참여 클리닉 4곳</p><div class="logos">'+logo("logo-mojelim","毛爵生髮診所")+logo("logo-20skin","四季診所")+logo("logo-shangli","上立美學")+logo("logo-pskin","彭賢禮皮膚科")+'</div><p class="sub" style="margin-top:24px">브리프 · 회의록</p><div class="gal" style="--gw:200px;--gh:280px">'+fig("brief-hk","인플루언서 선별 제안 자료","홍콩")+fig("brief-minutes","KOL 발행 요건·일정 회의록")+'</div><p class="note">*일부만 발췌하여 표시하며, 민감 정보는 블러 처리</p></div>',
+"project-2":'<div class="card wide"><p class="sub">ONLINE · 페이스북 페이지</p><div class="gal" style="--gw:170px;--gh:240px">'+fig("sh-anny","대표 캐릭터 애니(Anny)")+fig("sh-post-travel","여행지 소개 게시물")+fig("sh-post-interview","인터뷰 영상·경품 이벤트")+fig("sh-post-news","언론 보도 공유")+'</div><p class="sub" style="margin-top:24px">OFFLINE · 행사</p><div class="gal" style="--gw:170px;--gh:200px">'+fig("sh-workshop","유학 경험 워크숍","「最走心的出走機會－以色列」 · 2019.01.05")+fig("sh-poster","유월절 체험전 포스터","「周遊列國」 · 2019.03.24")+fig("sh-backwall","문화 전시 백월","「Shalom 以色列」 · 2019.05.10–12")+fig("sh-stamp","기념 스탬프")+'</div><ol class="evl" aria-label="오프라인 행사 목록"><li><b>2018.12</b><span>교회 순회 행사 「國際青年相約在聖城」</span></li><li><b>2019.01.05</b><span>유학 경험 워크숍 「最走心的出走機會－以色列」</span></li><li><b>2019.03.24</b><span>유월절 체험전 「周遊列國」</span></li><li><b>2019.04.20</b><span>부활절 러닝 「以色列文化展－逾你同喜越」</span></li><li><b>2019.05.10–12</b><span>문화 전시 「Shalom 以色列」</span></li></ol></div>'};
+const card=p=>'<a class="card proj" href="#'+p.id+'">'+(COV[p.id]||'')+'<span class="pt">'+p.n+'</span><h3>'+p.t+'</h3><div class="k">'+p.k+'<small>'+p.ks+'</small></div><div class="meta">'+p.org+' · '+p.per+'</div><div class="go">상세보기 <i>→</i></div></a>';
+
+document.getElementById("cases").innerHTML=P.map((p,i)=>{
+const SG=P.filter(q=>q.grp===p.grp),nx=SG.length>1?SG[(SG.indexOf(p)+1)%SG.length]:null;
+return '<article class="case" id="c-'+p.id+'"><section class="cbanner band"><div class="wrap"><div><a class="back" href="#'+({full:"skills",intern:"skills",extra:"edu"})[p.grp]+'" style="color:var(--ink)">← 목록으로</a><p class="org"><span class="pt" style="background:#fffffa;color:#3c5482;margin-right:12px">'+p.n+'</span>'+p.org+'</p><h1>'+p.t+'</h1></div><div class="facts"><div><span>기간</span><b>'+p.per+'</b></div><div><span>담당</span><b>'+p.role+'</b></div><div style="display:block;border:0"><span>기여도 '+p.c+'%</span><div class="meter"><i data-w="'+p.c+'"></i></div></div></div></div></section>'+
+'<section class="band"><div class="wrap cgrid">'+V[p.viz]+(G[p.id]||'')+
+'<div class="card blk wide sum"><h3>Outline</h3><ul>'+li(p.out)+'</ul></div>'+
+'<div class="card blk"><h3>Problem</h3><ul>'+li(p.pro)+'</ul></div>'+
+'<div class="card blk"><h3>Solution</h3><ul>'+li(p.sol)+'</ul></div>'+
+'<div class="card blk res"><h3>Result</h3><ul>'+li(p.res)+'</ul>'+(p.note?'<p class="note">*'+p.note+'</p>':'')+'</div>'+
+'<div class="card blk insight"><h3>Insight</h3><ul>'+li(p.ins)+'</ul></div>'+
+(nx?'<a class="card proj wide" href="#'+nx.id+'" style="min-height:0"><span class="tag" style="align-self:flex-start">다음 경험</span><h3>'+nx.t+'</h3><div class="go">상세보기 <i>→</i></div></a>':'')+
+'</div></section></article>'}).join("");
+
+const PLAN={
+tw:{st:[["1개월","KOC 30명"],["2~3개월","KOL 공구"]],
+a:["대상: 약국 RX 3종 세트 (PDRN·Retinoid·Urea)","타깃: 지성·트러블 피부 30대 중심","포지션: '지성·트러블 이후 케어' (Dr.Reju-All은 건조 소구)","선별: 본인이 지성·트러블 피부 · 3개월 내 PDRN·레티놀 협찬 없음"],
+b:["1개월 KOC 30명: 1주 언박싱·약국 스토리 → 4주 사용 후기","채널: Threads·Dcard 후기 + YouTube·Reels·TikTok 확산","2~3개월 KOL 공구: 인플루언서별 Shopee 링크 운영","KPI: ER·저장·공유 / 공구 링크 클릭·Shopee 주문","KOL 전환: ER KOC 내 상위 20% + 실제 링크 유입"],
+br:["접근: 트러블 흔적 PDRN·Retinoid + 팔·발꿈치 Urea","필수: 본인 피부 상태 · 1주/4주 기록 · 협찬 표기","금지: 치료·재생 효능 · 50,000ppm · 중국식 용어","톤: 대본 없이, 친구에게 말하듯 본인 언어로"],
+q:"「痘痘走了，痘印還賴著不走？」",qk:"여드름은 없어졌는데 자국은 아직도 버티는 중?",flow:"KOC 30명 → KOL 3~5명"},
+hk:{st:[["1~2개월","KOC 20명"],["3~4개월","KOL 확대"]],
+a:["대상: 약국 RX 3종 (PDRN·Retinoid·Urea, 공식몰 단품)","타깃: 민감·트러블 피부 20~30대","포지션: '실제 한국 약국 입점 + 민감 피부 테스트'","선별: 본인이 민감·트러블 피부 · 3개월 내 경쟁 브랜드 협찬 없음"],
+b:["1~2개월 KOC 20명: 1주 언박싱 → 4주 사용 후기","민감 피부 KOC 공개 모집 → ER 상위자 우선 섭외","채널: YouTube·IG Reels·샤오홍슈","KPI: ER·저장·공유 / 쿠폰 코드 사용·pcalm.hk 주문","KOL 전환: ER KOC 내 상위 20% + 실제 쿠폰 사용","계정 신설(2026.11)로 KOC 1개월 연장"],
+br:["접근: 얼굴 PDRN·Retinoid + 팔·발꿈치 Urea","필수: 본인 피부 상태 · 1주/4주 기록 · 협찬 표기","금지: 치료·재생 효능 · 50,000ppm","톤: 대본 없이, 광둥어는 크리에이터가 직접 작성"],
+q:"",qk:"",flow:"KOC 20명 → KOL 2~3명"}};
+const plan=document.getElementById("plan");
+const showPlan=m=>{const d=PLAN[m];
+plan.innerHTML='<div class="card"><span class="tag">Structure</span><div class="steps">'+d.st.map((s,i)=>(i?'<span class="arrow">→</span>':'')+'<span class="step">'+s[0]+' · '+s[1]+'</span>').join("")+'</div><ul>'+li(d.b)+'</ul></div><div class="card"><span class="tag">Target</span><ul style="margin-top:10px">'+li(d.a)+'</ul></div><div class="card" style="grid-column:1/-1"><span class="tag">KOC 브리프 · '+d.flow+'</span><ul style="margin-top:10px">'+li(d.br)+'</ul>'+(d.q?'<p class="quote">'+d.q+'</p><p class="note" style="margin-top:4px">'+d.qk+'</p>':'')+'</div>';
+for(const t of document.querySelectorAll(".tab"))t.setAttribute("aria-selected",t.id==="t-"+m)};
+for(const t of document.querySelectorAll(".tab"))t.addEventListener("click",()=>showPlan(t.id.slice(2)));
+document.querySelector(".tabs").addEventListener("keydown",e=>{if(e.key==="ArrowRight"||e.key==="ArrowLeft"){const n=document.getElementById("t-tw").getAttribute("aria-selected")==="true"?"hk":"tw";showPlan(n);document.getElementById("t-"+n).focus()}});
+showPlan("tw");
+
+const K=[["KOL A","대만","YouTube 메이크업 리뷰어 (혼합·지성 피부)","구독 2.4만 · 조회수 중앙값 약 1.3만 · 공구 운영 중","Retinoid 제안 (모공·트러블 자국)"],
+["KOL B","대만","YouTube 뷰티 리뷰어 (지성·홍조·트러블 자국 피부)","구독 6만 · 조회수 중앙값 약 1.1만 · ER 2.6% · 지성 피부 실측 리뷰","PDRN 제안"],
+["KOL C","홍콩","YouTube 뷰티·라이프 (트러블 피부 경험)","구독 14.5만 · 조회수 중앙값 약 3.6만 · 트러블 영상 1편 ER 2.2%","Retinoid 제안"],
+["KOC D","홍콩","YouTube 뷰티 리뷰어 (건성·민감 피부)","구독 0.7만 · 조회수 중앙값 약 6.5천 · ER 2.2% · 공병 리뷰","PDRN 제안"],
+["KOC E","대만","YouTube 뷰티 리뷰어 (T존 지성·민감 피부)","구독 2.4만 · 조회수 중앙값 약 2.1만 · 장시간 실측 리뷰","PDRN 제안 (피부 상태 확인 후)"]];
+document.getElementById("kol").innerHTML=K.map(k=>'<div class="card"><div class="who2"><b>'+k[0]+'</b><span class="tag">'+k[1]+'</span></div><h3 style="font-size:16px;margin-bottom:6px">'+k[2].replace(/·/g,"\u2060·").replace(/\(.+\)$/,'<span style="display:block">$&</span>')+'</h3><p>'+k[3].replace(/ · /g,"\u00a0· ")+'</p><div class="to">→ '+k[4]+'</div></div>').join("");
+
+const T=[["학력",[["2023.09 - 2026.02","서강대학교 일반대학원 신문방송학과 석사 (전략커뮤니케이션) · GPA 3.91/4.3"],["2021.09 - 2023.02","연세대학교 한국어학당"],["2015.09 - 2019.06","Taiwan Shih Hsin University 학사 (광고홍보학) · GPA 88/100"]]],["경력",[["2019.06 - 2021.12","YongYe Construction Co., Ltd. · 공공 공사 PM (2년 7개월)"],["2018.10 - 2018.12","Earnest IMC · IMC 마케팅 인턴 (3개월)"],["2017.07 - 2019.07","Taiwan Shih Hsin University 연구보조원 (파트타임) (2년 1개월)"],["2017.03 - 2017.09","Watson's Taiwan · 매장 스태프 (파트타임) (7개월)"]]],["활동 · 수상",[["2025.12","2025 한국PR학회 가을철 정기학술대회 발표"],["2025.03 - 2026.02","서강대학교 외국인 유학생 멘토"],["2024.06","Howz Media (파트타임) · K-Health 홍보물 디자인"],["2024.03 - 2025.08","서강대학교 신문방송학과 성적우수장학생"],["2023.09 - 2025.08","서강대학교 글로벌 장학생"],["2019.07","2019 MCEI Taipei 마케팅 커뮤니케이션 우수상 (팀 수상)"]]]];
+{const tl=document.getElementById("tl");
+tl.innerHTML='<div class="tl-tabs" role="tablist">'+T.map((g,i)=>'<button type="button" role="tab" id="tlt'+i+'" aria-controls="tlp'+i+'" aria-selected="'+(i?"false":"true")+'" tabindex="'+(i?-1:0)+'">'+g[0]+'</button>').join("")+'</div><div class="tl-view"><div class="tl-track">'+T.map((g,i)=>'<div class="tl-p" role="tabpanel" id="tlp'+i+'" aria-labelledby="tlt'+i+'">'+g[1].map(t=>'<div class="ti"><span>'+t[0]+'</span><b>'+t[1]+'</b></div>').join("")+'</div>').join("")+'</div></div>';
+const tabs=[...tl.querySelectorAll('[role=tab]')],ps=[...tl.querySelectorAll('.tl-p')],trk=tl.querySelector('.tl-track'),vw=tl.querySelector('.tl-view');let cur=0;
+const go=i=>{cur=(i+T.length)%T.length;trk.style.transform='translateX('+(-100*cur)+'%)';tabs.forEach((b,j)=>{b.setAttribute('aria-selected',j===cur);b.tabIndex=j===cur?0:-1});ps.forEach((p,j)=>{p.inert=j!==cur;p.setAttribute('aria-hidden',j!==cur)})};
+tabs.forEach((b,i)=>{b.onclick=()=>go(i);b.onkeydown=e=>{if(e.key==="ArrowRight"||e.key==="ArrowLeft"){e.preventDefault();go(cur+(e.key==="ArrowRight"?1:-1));tabs[cur].focus()}}});
+let x0=null;vw.addEventListener('pointerdown',e=>{x0=e.clientX});vw.addEventListener('pointerup',e=>{if(x0===null)return;const d=e.clientX-x0;x0=null;if(Math.abs(d)>40)go(cur+(d<0?1:-1))});
+go(0)}
+document.getElementById("tools").innerHTML=["SPSS","Excel","PowerPoint","Google Docs · Sheets","Photoshop","Illustrator","InDesign","Premiere Pro","Notion","Zotero","Claude · ChatGPT"].map(x=>'<span class="tag">'+x+'</span>').join("");
+
+const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const count=el=>{const to=+el.dataset.to,suf=el.dataset.suf||"";if(still||!to){return}const t0=performance.now(),d=1400;const step=now=>{const p=Math.min(1,(now-t0)/d),v=Math.round(to*(1-(1-p)**3));el.textContent=v.toLocaleString("ko-KR")+suf;if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const grow=root=>{for(const b of root.querySelectorAll("[data-w]")){b.style.width="0";requestAnimationFrame(()=>requestAnimationFrame(()=>{b.style.width=b.dataset.w+"%"}))}for(const n of root.querySelectorAll("[data-to]"))count(n)};
+for(const b of document.querySelectorAll("[data-w]"))b.style.width=b.dataset.w+"%";
+
+const homeEl=document.querySelector(".home");let first=true,lastHome="",pgT;const RM=matchMedia("(prefers-reduced-motion: reduce)").matches,VT=!!document.startViewTransition;
+const PG=[["home","소개","#overview"],["edu","학력","#edu"],["skills","핵심 역량","#skills"],["demo","P.CALM 제안","#demo"],["extra","기타 경험","#extra"]],SUB={};
+const pager=document.getElementById("pager");
+const setPage=pg=>{homeEl.dataset.page=pg;const sb=SUB[pg],np=sb?sb[0]:pg,k=PG.findIndex(x=>x[0]===np),pv=sb?PG[k]:PG[k-1],nx=sb?null:PG[k+1];
+pager.innerHTML=(pv?'<a class="pl pv" href="'+pv[2]+'" aria-label="이전: '+pv[1]+'" title="'+pv[1]+'"><i aria-hidden="true">←</i></a>':'')+'<div class="pgdots">'+PG.map((x,j)=>'<a href="'+x[2]+'" aria-label="'+x[1]+'"'+(j===k?' aria-current="page"':'')+'></a>').join("")+'</div>'+(nx?'<a class="pl nx" href="'+nx[2]+'" aria-label="다음: '+nx[1]+'" title="'+nx[1]+'"><i aria-hidden="true">→</i></a>':'');
+for(const a of document.querySelectorAll("nav .links a")){const x=a.getAttribute("href").slice(1),e=document.getElementById(x),s=e&&e.closest(".home > *");if(s&&s.dataset.pg===np){a.setAttribute("aria-current","page");const r=a.parentElement;if(r&&r.scrollWidth>r.clientWidth)r.scrollTo({left:a.offsetLeft-(r.clientWidth-a.offsetWidth)/2,behavior:"smooth"})}else a.removeAttribute("aria-current")}
+for(const s of homeEl.querySelectorAll(':scope > [data-pg="'+pg+'"]'))grow(s)};
+const route=()=>{const h=location.hash.slice(1);const c=document.getElementById("c-"+h);const was=document.body.classList.contains("casing");
+let pg=null,t=null;if(!c){const e=h&&document.getElementById(h);if(!e)pg="home";else{const s=e.closest(".home > *");if(s){pg=s.dataset.pg||null;t=e}else t=e}}
+const chg=!!pg&&pg!==homeEl.dataset.page;
+if(c){const b=c.querySelector(".back");if(b){if(!b.dataset.def)b.dataset.def=b.getAttribute("href");b.setAttribute("href",lastHome?"#"+lastHome:b.dataset.def)}}else lastHome=h||"top";
+const f=first;const swap=()=>{for(const a of document.querySelectorAll(".case"))a.classList.remove("on");
+if(c){document.body.classList.add("casing");c.classList.add("on");scrollTo(0,0);grow(c);return}
+document.body.classList.remove("casing");if(chg||f)setPage(pg||homeEl.dataset.page);
+const fst=t&&homeEl.querySelector(':scope > [data-pg="'+homeEl.dataset.page+'"]')===t;
+if(t&&!fst)t.scrollIntoView(was||chg?{behavior:"instant"}:{behavior:"smooth"});else if(was||chg||fst)scrollTo({top:0,behavior:was||chg?"instant":"smooth"})};
+const big=!first&&(chg||was||!!c);first=false;clearTimeout(pgT);document.body.classList.remove("pg-out");
+if(!big||RM)swap();else if(VT)document.startViewTransition(swap);
+else{document.body.classList.add("pg-out");pgT=setTimeout(()=>{swap();document.body.classList.remove("pg-out");document.body.classList.add("pg-in");pgT=setTimeout(()=>document.body.classList.remove("pg-in"),500)},180)}};
+addEventListener("hashchange",route);route();
+if(!document.body.classList.contains("casing"))grow(document.querySelector(".hero"));
+
+const shot=document.getElementById("shot"),shImgs=[...shot.querySelectorAll("img")],shN=document.getElementById("shotN"),shD=document.getElementById("shotDots");let si=0,sT;
+const shGo=i=>{si=(i+shImgs.length)%shImgs.length;shImgs.forEach((m,k)=>m.classList.toggle("on",k===si));[...shD.children].forEach((d,k)=>d.classList.toggle("on",k===si));shN.textContent=(si+1)+"/"+shImgs.length;shot.dataset.full=shImgs[si].getAttribute("src");shot.dataset.cap=shImgs[si].alt};
+shImgs.forEach((m,k)=>{const b=document.createElement("button");b.type="button";b.setAttribute("aria-label",(k+1)+"번째 이미지");if(!k)b.className="on";b.addEventListener("click",e=>{e.stopPropagation();shGo(k);shPlay()});shD.appendChild(b)});
+const shPlay=()=>{clearInterval(sT);if(!still)sT=setInterval(()=>shGo(si+1),2600)};shPlay();
+let lk=1284;const lkEl=document.getElementById("lk");if(!still)setInterval(()=>{lk+=1+Math.floor(Math.random()*3);lkEl.textContent=lk.toLocaleString("ko-KR")},1600);
+const lps=[...document.querySelectorAll(".lp")];let li2=0;if(!still)setInterval(()=>{lps.forEach((l,i)=>l.classList.toggle("hot",i===li2));li2=(li2+1)%lps.length},1400);
+
+const lb=document.getElementById("lb"),lbi=lb.querySelector("img");
+document.addEventListener("click",e=>{const b=e.target.closest("[data-full]");if(!b)return;lbi.src=b.dataset.full;lbi.alt=b.dataset.cap;lb.querySelector("p").textContent=b.dataset.cap;lb.showModal()});
+lb.addEventListener("click",e=>{if(e.target===lb||e.target.closest(".x"))lb.close()});
+const cp=document.getElementById("cp");cp.addEventListener("click",async()=>{try{await navigator.clipboard.writeText("heysoda0311@naver.com");cp.textContent="복사됨"}catch(e){cp.textContent="직접 선택해 복사해 주세요"}setTimeout(()=>cp.textContent="이메일 복사",2000)});
+}
+
+for(const xs of document.querySelectorAll(".xs")){const xsStill=matchMedia("(prefers-reduced-motion: reduce)").matches,tr=xs.querySelector(".xs-track"),cs=[...tr.children],dots=xs.querySelector(".xs-dots");let cur=0,auto;
+cs.forEach((c,i)=>{const b=document.createElement("button");b.type="button";b.setAttribute("role","tab");b.setAttribute("aria-label",(i+1)+"번째 항목");b.addEventListener("click",()=>{go(i);stop()});dots.appendChild(b)});
+const go=i=>{cur=(i+cs.length)%cs.length;const c=cs[cur];tr.scrollTo({left:c.offsetLeft-(tr.clientWidth-c.clientWidth)/2,behavior:xsStill?"auto":"smooth"})};
+const mark=()=>{const m=tr.scrollLeft+tr.clientWidth/2;let b=0,d=1e9;cs.forEach((c,i)=>{const x=Math.abs(c.offsetLeft+c.clientWidth/2-m);if(x<d){d=x;b=i}});cur=b;cs.forEach((c,i)=>c.classList.toggle("on",i===b));[...dots.children].forEach((d,i)=>d.setAttribute("aria-selected",i===b))};
+let rq;tr.addEventListener("scroll",()=>{cancelAnimationFrame(rq);rq=requestAnimationFrame(mark)},{passive:true});
+xs.querySelector(".xs-arr.l").addEventListener("click",()=>{go(cur-1);stop()});xs.querySelector(".xs-arr.r").addEventListener("click",()=>{go(cur+1);stop()});
+const stop=()=>clearInterval(auto);
+if(!xsStill){auto=setInterval(()=>go(cur+1),4200);for(const e of ["pointerdown","wheel","touchstart","keydown"])tr.addEventListener(e,stop,{passive:true})}
+mark()}
+</script>
+</body>
+</html>
