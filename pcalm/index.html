@@ -544,6 +544,7 @@ details.all summary small{font-weight:400;font-size:15px}
 .bar{display:flex;align-items:center}.bar i{flex:none;font-style:normal}.bar b{margin-left:10px;font-size:15px}
 @media(max-width:700px){html{scroll-padding-top:90px}.home>[id^=pcalm-]{scroll-margin-top:-38px}nav{flex-direction:column;align-items:stretch;gap:2px;padding:10px 12px 8px;top:-38px}nav b{padding-left:4px;line-height:30px}
 nav .links{max-width:none;overflow:visible;justify-content:space-between;gap:0}nav .links a{display:inline-flex;align-items:center;min-height:40px;padding:0 clamp(3px,1.5vw,10px);font-size:clamp(11.5px,3.6vw,14px);letter-spacing:-.02em}}
+@media(max-width:480px){.vs>div{grid-template-columns:minmax(0,1fr) 16px minmax(0,1fr);gap:6px}.vs p{padding:12px 4px}.pc{grid-template-columns:minmax(0,42fr) minmax(0,58fr);gap:14px}}
 </style>
 </head>
 <body>
@@ -631,8 +632,8 @@ nav .links{max-width:none;overflow:visible;justify-content:space-between;gap:0}n
     <div class="mkt" id="pcalm">
       <div class="mk"><h3>Consumer</h3><div class="dn"><div><i style="--v:76.8%">76.8%</i><b><svg class="fg" role="img" aria-label="대만"><use href="#f-tw"/></svg> 대만</b><span>여드름·피지 고민 지속<br>(30~49세 중심)</span></div><div><i style="--v:97%">97%</i><b><svg class="fg" role="img" aria-label="홍콩"><use href="#f-hk"/></svg> 홍콩</b><span>여드름 경험<br>(n=113)</span></div></div></div>
       <div class="mk"><h3>Platform</h3><div class="pb"><div class="hi"><span><svg class="fg" role="img" aria-label="대만"><use href="#f-tw"/></svg> Threads</span><u><i style="--w:100%"></i></u><b>895만</b></div><div><span><svg class="fg" role="img" aria-label="홍콩"><use href="#f-hk"/></svg> YouTube</span><u><i style="--w:73.1%"></i></u><b>654만</b></div><div><span><svg class="fg" role="img" aria-label="홍콩"><use href="#f-hk"/></svg> IG</span><u><i style="--w:44.7%"></i></u><b>400만</b></div></div><p class="cp"><svg class="fg" role="img" aria-label="대만"><use href="#f-tw"/></svg> Threads 월 게시물 2년간 약 <em>21배</em><br><svg class="fg" role="img" aria-label="홍콩"><use href="#f-hk"/></svg> TikTok 철수 → 샤오홍슈</p></div>
-      <div class="mk"><h3>Competition</h3><div class="vs"><div><small><svg class="fg" role="img" aria-label="대만"><use href="#f-tw"/></svg></small><p><b>Dr.Reju-All</b>공구·여행 하울<br>건조 피부 소구</p><i>vs</i><p><b>P.CALM</b>지성·트러블<br>이후 케어</p></div><div><small><svg class="fg" role="img" aria-label="홍콩"><use href="#f-hk"/></svg></small><p><b>SKINTIFIC</b>셀럽·팝업·할인<br>대형 예산</p><i>vs</i><p><b>P.CALM</b>약국 입점<br>민감 피부 테스트</p></div></div></div>
-      <div class="mk"><h3>P.CALM</h3><div class="pc"><button type="button" data-full="img/pcalm-3.jpg" data-cap="P.CALM 약국 한정 세트 이미지"><img src="img/pcalm-3.jpg" alt="P.CALM 약국 한정 세트 이미지" loading="lazy"></button><div><b>약 170개</b><span><svg class="fg" role="img" aria-label="대만"><use href="#f-tw"/></svg> RX 3종 누적 판매<br>→ 인지도 구축 단계</span><b>543건</b><span><svg class="fg" role="img" aria-label="홍콩"><use href="#f-hk"/></svg> RX 3종 리뷰 (공식몰)<br>2026.11 계정 개설</span></div></div></div>
+      <div class="mk"><h3>Competition</h3><div class="vs"><div><small><svg class="fg" role="img" aria-label="대만"><use href="#f-tw"/></svg></small><p><b>Dr.Reju-All</b>공구·여행 하울<br>PDRN은 건조 소구<br>12월 지성용 신제품</p><i>vs</i><p><b>P.CALM</b>지성·트러블<br>이후 케어</p></div><div><small><svg class="fg" role="img" aria-label="홍콩"><use href="#f-hk"/></svg></small><p><b>SKINTIFIC</b>셀럽·팝업·할인<br>대형 예산</p><i>vs</i><p><b>P.CALM</b>약국 입점<br>민감 피부 테스트</p></div></div></div>
+      <div class="mk"><h3>P.CALM</h3><div class="pc"><button type="button" data-full="img/pcalm-3.jpg" data-cap="P.CALM 약국 한정 세트 이미지"><img src="img/pcalm-3.jpg" alt="P.CALM 약국 한정 세트 이미지" loading="lazy"></button><div><b>약 170개</b><span><svg class="fg" role="img" aria-label="대만"><use href="#f-tw"/></svg> RX 3종 누적 판매<br>→ 인지도 구축 단계</span><b>543건</b><span><svg class="fg" role="img" aria-label="홍콩"><use href="#f-hk"/></svg> RX 3종 리뷰 (공식몰)<br>→ IG 운영 초기 (2026.12~)</span></div></div></div>
     </div>
   </div>
 </section>
@@ -650,7 +651,7 @@ nav .links{max-width:none;overflow:visible;justify-content:space-between;gap:0}n
 
 <section class="band pcalm" id="pcalm-kol" data-pg="demo">
   <div class="wrap">
-    <div class="head"><h2>인플루언서 선별 (익명&nbsp;예시)</h2><p>KOL = 공구, KOC = 체험 후기. 팔로워 수가 아닌 역할 기준입니다. 채널 화면은 2026.12.24 캡처이며, 개인 식별 정보는 모자이크 처리했습니다.</p></div>
+    <div class="head"><h2>인플루언서 선별 (익명&nbsp;예시)</h2><p>KOL = 공구, KOC = 체험 후기. 팔로워 수가 아닌 역할 기준입니다. 채널 화면·수치는 2026.12.24 기준이며, 개인 식별 정보는 모자이크 처리했습니다.</p></div>
     <div class="kol" id="kol"></div>
     <div class="nc">
       <div class="ok"><h4>✓ 진짜 반응<small>예시 댓글</small></h4><div class="bub"><i><svg class="fg" role="img" aria-label="대만"><use href="#f-tw"/></svg></i><p><span lang="zh-Hant">各位實實們，我也是油肌，夏天擦會黏嗎？</span><small>대만 유행어 「實實」 · 본인 피부 고민으로 질문</small></p></div><div class="bub"><i><svg class="fg" role="img" aria-label="대만"><use href="#f-tw"/></svg></i><p><span lang="zh-Hant">這個霜我用過，YBSG，大推</span><small>대만 유행어 「YBSG」(대박) · 직접&nbsp;써&nbsp;본&nbsp;후기</small></p></div><div class="bub"><i><svg class="fg" role="img" aria-label="홍콩"><use href="#f-hk"/></svg></i><p><span lang="zh-Hant">敏感肌用唔用得㗎？</span><small>현지 광둥어로 질문</small></p></div></div>
@@ -658,7 +659,7 @@ nav .links{max-width:none;overflow:visible;justify-content:space-between;gap:0}n
     </div>
     <details class="more"><summary>Native Check · Exclusion 기준 보기</summary><div class="diag" style="margin-top:4px">
       <div class="dg"><b>Native Check</b><br><svg class="fg" role="img" aria-label="대만"><use href="#f-tw"/></svg> 댓글이 실제 대만 말투·대화형인지 (봇·중국 계정 구분) · 피부 고민을 본인 경험으로 말하는지 (업자식 문체 제외)<br><svg class="fg" role="img" aria-label="홍콩"><use href="#f-hk"/></svg> 광둥어 댓글 비중 · 현지 거주 여부 확인</div>
-      <div class="dg"><b>Exclusion</b><br>의료인 신분 추천 (화장품 광고 규정 리스크) · 링크 유도형 공구 계정 (최근 ER 0%) · 중국 용어·간체 위주 계정 (대만 팔로워 반감)</div>
+      <div class="dg"><b>Exclusion</b><br>의료인 신분 추천 (화장품 광고 규정 리스크) · 링크 유도형 공구 계정 (리뷰 없이 링크 글 위주) · 중국 용어·간체 위주 계정 (대만 팔로워 반감)</div>
     </div></details>
 
   </div>
@@ -682,7 +683,7 @@ nav .links{max-width:none;overflow:visible;justify-content:space-between;gap:0}n
       <div class="lp"><h3>Report</h3><p>주간: 인플루언서별 조회·ER·클릭·주문 비교<br>월간: 시장별 상위 콘텐츠·예산 효율</p></div>
     </div>
     </details>
-    <details class="more"><summary>출처 · 산정 기준 보기</summary><p class="src" style="margin-top:4px;opacity:.85">출처: DataReportal Digital 2027(광고 도달 기준) · udn×QSearch(2026) · 대만피부미용외과의학회(2026.04) · 홍콩피부건강기금(2025.06, n=113) · 각 브랜드 공식몰·Shopee·SNS(2026.12.14 기준). 인플루언서 수치는 2026.12.22 공개 데이터 기준 (제외 기준은 12.09) · ER = (좋아요+댓글) ÷ 조회수 · 중앙값·ER = YouTube 최근 20개 · 제안 제품은 콘텐츠 메인 소구 기준 (대만 판매는 3종 세트). 효능 문구는 각 시장 광고 규정 확인 후 확정.</p></details>
+    <details class="more"><summary>출처 · 산정 기준 보기</summary><p class="src" style="margin-top:4px;opacity:.85">출처: DataReportal Digital 2027(2026.11 발행, 광고 도달 기준) · udn×QSearch(2026.09 보도, 2024.07→2026.06 비교) · 대만피부미용외과의학회(2026.04) · 홍콩피부건강기금(2025.06, n=113) · 각 브랜드 공식몰·Shopee·SNS(2026.12.24 기준). 인플루언서 수치는 2026.12.24 공개 데이터 기준 · Shopee 판매량 = RX 단품 3종 합계 (세트 제외) · ER = (좋아요+댓글) ÷ 조회수 · 중앙값·ER = YouTube 최근 20개 · 제안 제품은 콘텐츠 메인 소구 기준 (대만 판매는 3종 세트). 효능 문구는 각 시장 광고 규정 확인 후 확정.</p></details>
   </div>
 </section>
 
@@ -768,13 +769,13 @@ return '<article class="case" id="c-'+p.id+'"><section class="cbanner band"><div
 
 const PLAN={
 tw:{st:[["1개월","KOC 30명"],["2~3개월","KOL 공구"]],
-a:["대상: 약국 RX 3종 세트 (PDRN·Retinoid·Urea)","타깃: 지성·트러블 피부 30대 중심","포지션: '지성·트러블 이후 케어' (Dr.Reju-All은 건조 소구)","선별: 본인이 지성·트러블 피부 · 3개월 내 PDRN·레티놀 협찬 없음"],
+a:["대상: 약국 RX 3종 세트 (PDRN·Retinoid·Urea)","타깃: 지성·트러블 피부 30대 중심","포지션: '지성·트러블 이후 케어' (Dr.Reju-All PDRN은 건조 소구)","선별: 본인이 지성·트러블 피부 · 3개월 내 PDRN·레티놀 협찬 없음"],
 b:["1개월 KOC 30명: 1주 언박싱·약국 스토리 → 4주 사용 후기","채널: Threads·Dcard 후기 + YouTube·Reels·TikTok 확산","KOC부터 개별 Shopee 링크 발급 → 2~3개월 KOL 공구","KPI: ER·저장·공유 / 공구 링크 클릭·Shopee 주문","KOL 전환: ER KOC 내 상위 20% + 실제 링크 유입"],
 br:["접근: 트러블 흔적 PDRN·Retinoid + 팔·발꿈치 Urea","필수: 본인 피부 상태 · 1주/4주 기록 · 협찬 표기","금지: 치료·재생 효능 · 50,000ppm · 중국식 용어","톤: 대본 없이, 친구에게 말하듯 본인 언어로"],
 q:"「痘痘走了，痘印還賴著不走？」",qk:"여드름은 없어졌는데 자국은 아직도 버티는 중?",flow:"KOC 30명 → KOL 3~5명",n:[30,6,3,5],kp:"ER 상위 20%",kf:"링크 유입 확인 후 공구",tg:["pcalm-1","P.CALM ACTIVE PDRN 50,000PPM 광고 이미지","지성·트러블 피부 30대 중심","'지성·트러블 이후 케어' 포지션","50% 45%"]},
 hk:{st:[["1~2개월","KOC 20명"],["3~4개월","KOL 확대"]],
 a:["대상: 약국 RX 3종 (PDRN·Retinoid·Urea, 공식몰 단품)","타깃: 민감·트러블 피부 20~30대","포지션: '실제 한국 약국 입점 + 민감 피부 테스트'","선별: 본인이 민감·트러블 피부 · 3개월 내 경쟁 브랜드 협찬 없음"],
-b:["1~2개월 KOC 20명: 1주 언박싱 → 4주 사용 후기","민감 피부 KOC 공개 모집 → ER 상위자 우선 섭외","채널: YouTube·IG Reels·샤오홍슈 (KOC별 쿠폰 발급)","KPI: ER·저장·공유 / 쿠폰 코드 사용·pcalm.hk 주문","KOL 전환: ER KOC 내 상위 20% + 실제 쿠폰 사용","계정 신설(2026.11)로 KOC 1개월 연장"],
+b:["1~2개월 KOC 20명: 1주 언박싱 → 4주 사용 후기","민감 피부 KOC 공개 모집 → ER 상위자 우선 섭외","채널: YouTube·IG Reels·샤오홍슈 (KOC별 쿠폰 발급)","KPI: ER·저장·공유 / 쿠폰 코드 사용·pcalm.hk 주문","KOL 전환: ER KOC 내 상위 20% + 실제 쿠폰 사용","IG 운영 초기(2026.12~)라 KOC 1개월 연장"],
 br:["접근: 얼굴 PDRN·Retinoid + 팔·발꿈치 Urea","필수: 본인 피부 상태 · 1주/4주 기록 · 협찬 표기","금지: 치료·재생 효능 · 50,000ppm","톤: 대본 없이, 광둥어는 크리에이터가 직접 작성"],
 q:"",qk:"",flow:"KOC 20명 → KOL 2~3명",n:[20,4,2,3],kp:"ER 상위 20%",kf:"쿠폰 사용 확인 후 확대",tg:["pcalm-2","P.CALM 약국 입점 프로모션 이미지","민감·트러블 피부 20~30대","'실제 한국 약국 입점 + 민감 피부 테스트' 포지션","50% 88%"]}};
 const bi=(n,t)=>'<button type="button" data-full="img/pcalm-'+n+'.jpg" data-cap="'+t+'"><img src="img/pcalm-'+n+'.jpg" alt="'+t+'" decoding="async"></button>';
