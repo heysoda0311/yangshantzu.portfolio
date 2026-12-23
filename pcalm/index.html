@@ -200,10 +200,12 @@ body.casing .case.on{display:block}
 .b3 span{display:block;margin-top:8px;text-align:center;font-size:14px;line-height:1.4;color:var(--mute)}
 .b3 b{display:block;color:var(--ink)}
 @media(max-width:820px){.brief{grid-template-columns:minmax(0,1fr)}.bph{margin-top:10px}}
-.kol{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:14px}
+.kol{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:14px;margin-top:14px}
 .kol .card{background:var(--card);color:var(--ink);border:0;padding:20px}
 .kol .who2{display:flex;justify-content:space-between;gap:8px;align-items:center;margin-bottom:8px}
 .kol .who2 b{font-size:18px}
+.kol .cap{display:block;width:100%;padding:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff;cursor:zoom-in;margin-bottom:12px}
+.kol .cap img{display:block;width:100%;height:auto;aspect-ratio:880/651}
 .kol p{font-size:15px;color:var(--mute)}
 .kol .to{margin-top:10px;font-weight:700;font-size:15px}
 .loop{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:14px;counter-reset:s}
@@ -534,7 +536,7 @@ nav b{flex:none;white-space:nowrap}nav .links a{flex:none}nav .links{position:re
     <div class="plan" id="plan" role="tabpanel"></div>
 
     <h3 style="margin-top:44px;font-size:24px" id="pcalm-kol">인플루언서 선별 (익명 예시)</h3>
-    <p style="opacity:.8;margin-top:6px">KOL = 공구, KOC = 체험 후기. 팔로워 수가 아닌 역할 기준입니다.</p>
+    <p style="opacity:.8;margin-top:6px">KOL = 공구, KOC = 체험 후기. 팔로워 수가 아닌 역할 기준입니다. 채널 화면은 2026.12.24 캡처이며, 개인 식별 정보는 모자이크 처리했습니다.</p>
     <div class="kol" id="kol"></div>
     <div class="diag" style="margin-top:14px">
       <div class="dg"><b>Native Check</b><br>대만: 댓글이 실제 대만 말투·대화형인지 (봇·중국 계정 구분) · 피부 고민을 본인 경험으로 말하는지 (업자식 문체 제외)<br>홍콩: 광둥어 댓글 비중 · 현지 거주 여부 확인</div>
@@ -665,7 +667,7 @@ const K=[["KOL A","대만","YouTube 메이크업 리뷰어 (혼합·지성 피�
 ["KOL C","홍콩","YouTube 뷰티·라이프 (트러블 피부 경험)","구독 14.5만 · 조회수 중앙값 약 3.6만 · ER 1.9% · 트러블 영상 1편","Retinoid 제안"],
 ["KOC D","홍콩","YouTube 뷰티 리뷰어 (건성·민감 피부)","구독 0.7만 · 조회수 중앙값 약 6.5천 · ER 2.2% · 공병 리뷰","PDRN 제안"],
 ["KOC E","대만","YouTube 뷰티 리뷰어 (T존 지성·민감 피부)","구독 2.4만 · 조회수 중앙값 약 2.1만 · ER 2.4% · 실측 리뷰","PDRN 제안 (피부 상태 확인 후)"]];
-document.getElementById("kol").innerHTML=K.map(k=>'<div class="card"><div class="who2"><b>'+k[0]+'</b><span class="tag">'+k[1]+'</span></div><h3 style="font-size:16px;margin-bottom:6px">'+k[2].replace(/·/g,"\u2060·").replace(/\(.+\)$/,'<span style="display:block">$&</span>')+'</h3><p>'+k[3].replace(/ · /g,"\u00a0· ").replace(/ER /g,"ER\u00a0")+'</p><div class="to">→ '+k[4]+'</div></div>').join("");
+document.getElementById("kol").innerHTML=K.map(k=>'<div class="card"><div class="who2"><b>'+k[0]+'</b><span class="tag">'+k[1]+'</span></div><button type="button" class="cap" data-full="img/pick-'+k[0].slice(-1).toLowerCase()+'.jpg" data-cap="'+k[0]+' · YouTube 채널 화면 (모자이크 처리)"><img src="img/pick-'+k[0].slice(-1).toLowerCase()+'.jpg" alt="'+k[0]+' YouTube 채널 화면 (모자이크 처리)" width="880" height="651" decoding="async"></button><h3 style="font-size:16px;margin-bottom:6px">'+k[2].replace(/·/g,"\u2060·").replace(/\(.+\)$/,'<span style="display:block">$&</span>')+'</h3><p>'+k[3].replace(/ · /g,"\u00a0· ").replace(/ER /g,"ER\u00a0")+'</p><div class="to">→ '+k[4]+'</div></div>').join("");
 
 const T=[["학력",[["2023.09 - 2026.02","서강대학교 일반대학원 신문방송학과 석사 (전략커뮤니케이션) · GPA 3.91/4.3"],["2021.09 - 2023.02","연세대학교 한국어학당"],["2015.09 - 2019.06","Taiwan Shih Hsin University 학사 (광고홍보학) · GPA 88/100"]]],["경력",[["2019.06 - 2021.12","YongYe Construction Co., Ltd. · 공공 공사 PM (2년 7개월)"],["2018.10 - 2018.12","Earnest IMC · IMC 마케팅 인턴 (3개월)"],["2017.07 - 2019.07","Taiwan Shih Hsin University 연구보조원 (파트타임) (2년 1개월)"],["2017.03 - 2017.09","Watson's Taiwan · 매장 스태프 (파트타임) (7개월)"]]],["활동 · 수상",[["2025.12","2025 한국PR학회 가을철 정기학술대회 발표"],["2025.03 - 2026.02","서강대학교 외국인 유학생 멘토"],["2024.06","Howz Media (파트타임) · K-Health 홍보물 디자인"],["2024.03 - 2025.08","서강대학교 신문방송학과 성적우수장학생"],["2023.09 - 2025.08","서강대학교 글로벌 장학생"],["2019.07","2019 MCEI Taipei 마케팅 커뮤니케이션 우수상 (팀 수상)"]]]];
 {const tl=document.getElementById("tl");
