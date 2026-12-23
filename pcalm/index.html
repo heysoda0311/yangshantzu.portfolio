@@ -554,7 +554,7 @@ nav b{flex:none;white-space:nowrap}nav .links a{flex:none}nav .links{position:re
       <div class="dg"><b>ER ↑ 조회 ↓</b> → 충성 팔로워형 · KOL 공구 후보</div>
       <div class="dg"><b>조회 ↑ ER ↓</b> → 노출형 · 단가 재협상 또는 제외</div>
     </div>
-    <p class="src">출처: DataReportal Digital 2027(광고 도달 기준) · udn×QSearch(2026) · 대만피부미용외과의학회(2026.04) · 홍콩피부건강기금(2025.06, n=113) · 각 브랜드 공식몰·Shopee·SNS(2026.12.14 기준). 인플루언서 수치는 2026.12.22 공개 데이터 기준 (제외 기준은 12.09) · 중앙값 = YouTube 최근 20개. 효능 문구는 각 시장 광고 규정 확인 후 확정.</p>
+    <p class="src">출처: DataReportal Digital 2027(광고 도달 기준) · udn×QSearch(2026) · 대만피부미용외과의학회(2026.04) · 홍콩피부건강기금(2025.06, n=113) · 각 브랜드 공식몰·Shopee·SNS(2026.12.14 기준). 인플루언서 수치는 2026.12.22 공개 데이터 기준 (제외 기준은 12.09) · ER = (좋아요+댓글) ÷ 조회수 · 중앙값·ER = YouTube 최근 20개 · 제안 제품은 콘텐츠 메인 소구 기준 (대만 판매는 3종 세트). 효능 문구는 각 시장 광고 규정 확인 후 확정.</p>
   </div>
 </section>
 
@@ -641,12 +641,12 @@ return '<article class="case" id="c-'+p.id+'"><section class="cbanner band"><div
 const PLAN={
 tw:{st:[["1개월","KOC 30명"],["2~3개월","KOL 공구"]],
 a:["대상: 약국 RX 3종 세트 (PDRN·Retinoid·Urea)","타깃: 지성·트러블 피부 30대 중심","포지션: '지성·트러블 이후 케어' (Dr.Reju-All은 건조 소구)","선별: 본인이 지성·트러블 피부 · 3개월 내 PDRN·레티놀 협찬 없음"],
-b:["1개월 KOC 30명: 1주 언박싱·약국 스토리 → 4주 사용 후기","채널: Threads·Dcard 후기 + YouTube·Reels·TikTok 확산","2~3개월 KOL 공구: 인플루언서별 Shopee 링크 운영","KPI: ER·저장·공유 / 공구 링크 클릭·Shopee 주문","KOL 전환: ER KOC 내 상위 20% + 실제 링크 유입"],
+b:["1개월 KOC 30명: 1주 언박싱·약국 스토리 → 4주 사용 후기","채널: Threads·Dcard 후기 + YouTube·Reels·TikTok 확산","KOC부터 개별 Shopee 링크 발급 → 2~3개월 KOL 공구","KPI: ER·저장·공유 / 공구 링크 클릭·Shopee 주문","KOL 전환: ER KOC 내 상위 20% + 실제 링크 유입"],
 br:["접근: 트러블 흔적 PDRN·Retinoid + 팔·발꿈치 Urea","필수: 본인 피부 상태 · 1주/4주 기록 · 협찬 표기","금지: 치료·재생 효능 · 50,000ppm · 중국식 용어","톤: 대본 없이, 친구에게 말하듯 본인 언어로"],
 q:"「痘痘走了，痘印還賴著不走？」",qk:"여드름은 없어졌는데 자국은 아직도 버티는 중?",flow:"KOC 30명 → KOL 3~5명"},
 hk:{st:[["1~2개월","KOC 20명"],["3~4개월","KOL 확대"]],
 a:["대상: 약국 RX 3종 (PDRN·Retinoid·Urea, 공식몰 단품)","타깃: 민감·트러블 피부 20~30대","포지션: '실제 한국 약국 입점 + 민감 피부 테스트'","선별: 본인이 민감·트러블 피부 · 3개월 내 경쟁 브랜드 협찬 없음"],
-b:["1~2개월 KOC 20명: 1주 언박싱 → 4주 사용 후기","민감 피부 KOC 공개 모집 → ER 상위자 우선 섭외","채널: YouTube·IG Reels·샤오홍슈","KPI: ER·저장·공유 / 쿠폰 코드 사용·pcalm.hk 주문","KOL 전환: ER KOC 내 상위 20% + 실제 쿠폰 사용","계정 신설(2026.11)로 KOC 1개월 연장"],
+b:["1~2개월 KOC 20명: 1주 언박싱 → 4주 사용 후기","민감 피부 KOC 공개 모집 → ER 상위자 우선 섭외","채널: YouTube·IG Reels·샤오홍슈 (KOC별 쿠폰 발급)","KPI: ER·저장·공유 / 쿠폰 코드 사용·pcalm.hk 주문","KOL 전환: ER KOC 내 상위 20% + 실제 쿠폰 사용","계정 신설(2026.11)로 KOC 1개월 연장"],
 br:["접근: 얼굴 PDRN·Retinoid + 팔·발꿈치 Urea","필수: 본인 피부 상태 · 1주/4주 기록 · 협찬 표기","금지: 치료·재생 효능 · 50,000ppm","톤: 대본 없이, 광둥어는 크리에이터가 직접 작성"],
 q:"",qk:"",flow:"KOC 20명 → KOL 2~3명"}};
 const bi=(n,t)=>'<button type="button" data-full="img/pcalm-'+n+'.jpg" data-cap="'+t+'"><img src="img/pcalm-'+n+'.jpg" alt="'+t+'" decoding="async"></button>';
@@ -660,12 +660,12 @@ for(const t of document.querySelectorAll(".tab"))t.addEventListener("click",()=>
 document.querySelector(".tabs").addEventListener("keydown",e=>{if(e.key==="ArrowRight"||e.key==="ArrowLeft"){const n=document.getElementById("t-tw").getAttribute("aria-selected")==="true"?"hk":"tw";showPlan(n);document.getElementById("t-"+n).focus()}});
 showPlan("tw");
 
-const K=[["KOL A","대만","YouTube 메이크업 리뷰어 (혼합·지성 피부)","구독 2.4만 · 조회수 중앙값 약 1.3만 · 공구 운영 중","Retinoid 제안 (모공·트러블 자국)"],
+const K=[["KOL A","대만","YouTube 메이크업 리뷰어 (혼합·지성 피부)","구독 2.4만 · 조회수 중앙값 약 1.3만 · ER 1.9% · 공구 운영 중","Retinoid 제안 (트러블 자국)"],
 ["KOL B","대만","YouTube 뷰티 리뷰어 (지성·홍조·트러블 자국 피부)","구독 6만 · 조회수 중앙값 약 1.1만 · ER 2.6% · 지성 피부 실측 리뷰","PDRN 제안"],
-["KOL C","홍콩","YouTube 뷰티·라이프 (트러블 피부 경험)","구독 14.5만 · 조회수 중앙값 약 3.6만 · 트러블 영상 1편 ER 2.2%","Retinoid 제안"],
+["KOL C","홍콩","YouTube 뷰티·라이프 (트러블 피부 경험)","구독 14.5만 · 조회수 중앙값 약 3.6만 · ER 1.9% · 트러블 영상 1편","Retinoid 제안"],
 ["KOC D","홍콩","YouTube 뷰티 리뷰어 (건성·민감 피부)","구독 0.7만 · 조회수 중앙값 약 6.5천 · ER 2.2% · 공병 리뷰","PDRN 제안"],
-["KOC E","대만","YouTube 뷰티 리뷰어 (T존 지성·민감 피부)","구독 2.4만 · 조회수 중앙값 약 2.1만 · 장시간 실측 리뷰","PDRN 제안 (피부 상태 확인 후)"]];
-document.getElementById("kol").innerHTML=K.map(k=>'<div class="card"><div class="who2"><b>'+k[0]+'</b><span class="tag">'+k[1]+'</span></div><h3 style="font-size:16px;margin-bottom:6px">'+k[2].replace(/·/g,"\u2060·").replace(/\(.+\)$/,'<span style="display:block">$&</span>')+'</h3><p>'+k[3].replace(/ · /g,"\u00a0· ")+'</p><div class="to">→ '+k[4]+'</div></div>').join("");
+["KOC E","대만","YouTube 뷰티 리뷰어 (T존 지성·민감 피부)","구독 2.4만 · 조회수 중앙값 약 2.1만 · ER 2.4% · 실측 리뷰","PDRN 제안 (피부 상태 확인 후)"]];
+document.getElementById("kol").innerHTML=K.map(k=>'<div class="card"><div class="who2"><b>'+k[0]+'</b><span class="tag">'+k[1]+'</span></div><h3 style="font-size:16px;margin-bottom:6px">'+k[2].replace(/·/g,"\u2060·").replace(/\(.+\)$/,'<span style="display:block">$&</span>')+'</h3><p>'+k[3].replace(/ · /g,"\u00a0· ").replace(/ER /g,"ER\u00a0")+'</p><div class="to">→ '+k[4]+'</div></div>').join("");
 
 const T=[["학력",[["2023.09 - 2026.02","서강대학교 일반대학원 신문방송학과 석사 (전략커뮤니케이션) · GPA 3.91/4.3"],["2021.09 - 2023.02","연세대학교 한국어학당"],["2015.09 - 2019.06","Taiwan Shih Hsin University 학사 (광고홍보학) · GPA 88/100"]]],["경력",[["2019.06 - 2021.12","YongYe Construction Co., Ltd. · 공공 공사 PM (2년 7개월)"],["2018.10 - 2018.12","Earnest IMC · IMC 마케팅 인턴 (3개월)"],["2017.07 - 2019.07","Taiwan Shih Hsin University 연구보조원 (파트타임) (2년 1개월)"],["2017.03 - 2017.09","Watson's Taiwan · 매장 스태프 (파트타임) (7개월)"]]],["활동 · 수상",[["2025.12","2025 한국PR학회 가을철 정기학술대회 발표"],["2025.03 - 2026.02","서강대학교 외국인 유학생 멘토"],["2024.06","Howz Media (파트타임) · K-Health 홍보물 디자인"],["2024.03 - 2025.08","서강대학교 신문방송학과 성적우수장학생"],["2023.09 - 2025.08","서강대학교 글로벌 장학생"],["2019.07","2019 MCEI Taipei 마케팅 커뮤니케이션 우수상 (팀 수상)"]]]];
 {const tl=document.getElementById("tl");
