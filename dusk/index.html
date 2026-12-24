@@ -639,8 +639,6 @@ nav .links{max-width:none;overflow:visible;justify-content:space-between;gap:0}n
 .duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}@media(max-width:860px){.duo{grid-template-columns:minmax(0,1fr)}}
 .duo .card:hover{transform:none;box-shadow:none}.duo h3{margin-bottom:12px;color:var(--wine2);font-size:21px}
 .dm{border-radius:4px 20px 20px 20px;background:var(--soft);padding:16px 18px;font:400 17px/1.75 "Noto Sans TC",var(--f)}
-.calc{display:grid;gap:14px}.calc output{display:block;font-size:46px;font-weight:700;line-height:1.1;color:var(--acct);font-variant-numeric:tabular-nums}
-.calc label{display:flex;justify-content:space-between;gap:12px;font-size:16px}.calc input{width:100%;accent-color:var(--acc);height:28px}
 .jt{margin:0;display:grid}.jt div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:14px;padding:12px 0;border-top:1px solid var(--line);font-size:16px;line-height:1.55}.jt div:first-child{border-top:0;padding-top:0}.jt dt{color:var(--mute)}.jt dd{margin:0;font-weight:700}
 .jt.nar div{grid-template-columns:4.6em minmax(0,1fr)}
 .tw2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.tw2 p{margin:0;border-radius:16px;padding:12px 10px;background:rgba(255,255,255,.1);text-align:center;font-size:15px;line-height:1.5}.tw2 b{display:block;font-size:20px;color:#ffd8b5}
@@ -652,6 +650,11 @@ nav .links{max-width:none;overflow:visible;justify-content:space-between;gap:0}n
 .lng{margin:0;display:grid;gap:10px}.lng p{display:flex;align-items:center;gap:12px;font:700 20px/1.4 "Noto Sans TC",var(--f)}.lng s{color:var(--mute);font-weight:400}.lng i{font-style:normal;color:var(--acct)}.lng small{display:block;font:400 15px/1.5 var(--f);color:var(--mute)}
 :root[data-theme=dark] :is(.cmp .hd>div,.wk b,.duo h3,.fit h3){color:#a9c8ff}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) :is(.cmp .hd>div,.wk b,.duo h3,.fit h3){color:#a9c8ff}}
 :root[data-theme=dark] .wk li:last-child b{color:#fffffa}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .wk li:last-child b{color:#fffffa}}
+.mkt.m3{grid-template-columns:repeat(3,minmax(0,1fr))}@media(max-width:980px){.mkt.m3{grid-template-columns:minmax(0,1fr)}}
+.mkt.m3 .cp b{display:block;color:#ffd8b5;font-size:16px;margin-bottom:2px}.mkt.m3 .big2{text-align:center;margin:auto 0;color:#ffd8b5}
+#plan-test .duo{margin-bottom:18px}
+#native .diag{grid-template-columns:minmax(0,1fr)}
+.jt.one div{grid-template-columns:minmax(0,1fr);gap:4px}.jt.one dd{font-size:18px}.jt small{display:block;font-weight:400;font-size:15px;color:var(--mute);margin-top:2px}.nb{white-space:nowrap}
 @media print{.srcs ul{display:block}}
 </style>
 </head>
@@ -697,7 +700,7 @@ nav .links{max-width:none;overflow:visible;justify-content:space-between;gap:0}n
 <section class="band" id="overview" data-pg="home">
   <div class="wrap">
     <div class="head"><h2>포트폴리오 개요</h2><p>카드를 누르면 해당 영역으로 이동합니다.</p></div>
-    <div class="ovrow"><a class="card ovc" href="#edu"><h3>프로필</h3><div class="ovb"><ul><li>YongYe · 공공&nbsp;공사&nbsp;PM</li><li>Earnest&nbsp;IMC · 마케팅&nbsp;인턴</li><li>서강대&nbsp;석사 · Shih&nbsp;Hsin&nbsp;학사</li><li>TOPIK&nbsp;6급 · 중국어</li></ul></div><div class="ovp"><img src="img/sh-workshop.jpg" alt="" loading="lazy" style="object-position:center 40%"></div></a><a class="card ovc" href="#match"><h3>직무역량</h3><div class="ovb"><ul><li>KOL·KOC 발굴·섭외·협업&nbsp;관리</li><li>콘텐츠 기획·검수·성과&nbsp;관리</li><li>숏폼 제작·번체 현지화</li><li>대만 SNS 운영·시장&nbsp;리서치</li></ul></div><div class="ovp"><div class="cov strip"><img src="img/kol-weibo.jpg" alt="" loading="lazy"><img src="img/kol-facebook.jpg" alt="" loading="lazy"><img src="img/kol-instagram.jpg" alt="" loading="lazy"></div></div></a><a class="card ovc" href="#plan"><h3>대만 제안</h3><div class="ovb"><ul><li>PARODEX 대만 시장 분석</li><li>대만에서 쓸 수 있는 광고&nbsp;문구</li><li>15초 숏폼 대본 (번체)</li><li>4주 테스트와 ROAS&nbsp;기준</li></ul></div><div class="ovp"><div class="cov ovq"><p lang="zh-Hant">刷牙，也可以用滴的？</p><p lang="zh-Hant">這瓶不是精華液，是牙膏</p></div></div></a><a class="card ovc" href="#extra"><h3>기타 경험</h3><div class="ovb"><p><b>분석</b><i>|</i><span>석사 논문 · SPSS 분석</span></p><p><b>시각</b><i>|</i><span>평면·전시 디자인 (Shalom! Israel, Howz)</span></p><p><b>AI</b><i>|</i><span>인플루언서 탐색 · 설문 현지화</span></p></div><div class="ovp"><img src="img/hw-magazine.jpg" alt="" loading="lazy"></div></a></div>
+    <div class="ovrow"><a class="card ovc" href="#edu"><h3>프로필</h3><div class="ovb"><ul><li>YongYe · 공공&nbsp;공사&nbsp;PM</li><li>Earnest&nbsp;IMC · 마케팅&nbsp;인턴</li><li>서강대&nbsp;석사 · Shih&nbsp;Hsin&nbsp;학사</li><li>TOPIK&nbsp;6급 · 중국어</li></ul></div><div class="ovp"><img src="img/sh-workshop.jpg" alt="" loading="lazy" style="object-position:center 40%"></div></a><a class="card ovc" href="#match"><h3>직무역량</h3><div class="ovb"><ul><li>KOL·KOC 발굴·섭외·협업&nbsp;관리</li><li>콘텐츠 기획·검수·성과&nbsp;관리</li><li>숏폼 제작·번체 현지화</li><li>대만 SNS 운영·시장&nbsp;리서치</li></ul></div><div class="ovp"><div class="cov strip"><img src="img/kol-weibo.jpg" alt="" loading="lazy"><img src="img/kol-facebook.jpg" alt="" loading="lazy"><img src="img/kol-instagram.jpg" alt="" loading="lazy"></div></div></a><a class="card ovc" href="#plan"><h3>대만 제안</h3><div class="ovb"><ul><li>PARODEX 대만 시장 분석</li><li>대만에서 쓸 수 있는 광고&nbsp;문구</li><li>15초 숏폼 대본 (번체)</li><li>KOC 섭외와 4주&nbsp;테스트</li></ul></div><div class="ovp"><div class="cov ovq"><p lang="zh-Hant">刷牙，也可以用滴的？</p><p lang="zh-Hant">這瓶不是精華液，是牙膏</p></div></div></a><a class="card ovc" href="#extra"><h3>기타 경험</h3><div class="ovb"><p><b>분석</b><i>|</i><span>석사 논문 · SPSS 분석</span></p><p><b>시각</b><i>|</i><span>평면·전시 디자인 (Shalom! Israel, Howz)</span></p><p><b>AI</b><i>|</i><span>인플루언서 탐색 · 설문 현지화</span></p></div><div class="ovp"><img src="img/hw-magazine.jpg" alt="" loading="lazy"></div></a></div>
   </div>
 </section>
 
@@ -751,7 +754,6 @@ nav .links{max-width:none;overflow:visible;justify-content:space-between;gap:0}n
     </div>
     <div class="diag">
       <div class="dg"><b>확인</b><br>실제 현지 말투의 대화형 댓글인지 확인 · 본인 경험을 담은 댓글인지 확인 · 현지 거주 여부 확인</div>
-      <div class="dg"><b>다른 시장에 적용할 때</b><br>한국어·중국어 댓글은 원문으로 확인 · 그 외 언어는 번역 도구로 1차 확인한 뒤 해당 언어가 가능한 팀원과 교차 확인</div>
     </div>
   </div>
 </section>
@@ -772,19 +774,18 @@ nav .links{max-width:none;overflow:visible;justify-content:space-between;gap:0}n
   <div class="wrap">
     <span class="badge">개인 제안 (공개 자료 기반) · 조회일 2026.12.25</span>
     <div class="head"><h2>PARODEX 대만 진출 제안</h2><p>한국에서 집행 중인 광고 방식을 대만에서 통하는 말로 다시 만드는 제안입니다.</p></div>
-    <div class="pgist"><div><span>제품</span><b>잇몸 앰플치약 2.0 (27ml)</b></div><div><span>타깃</span><b>30~49세, 본인 관리와 부모님 선물</b></div><div><span>방법</span><b>소재 6편 테스트 → 반응 좋은 KOC만 확장</b></div></div>
-    <div class="mkt">
-      <div class="mk"><h3>PARODEX 광고 현황</h3><div class="pb n3"><div class="hi"><span>한국</span><u><i style="--w:100%"></i></u><b>약 53건</b></div><div><span>대만</span><u><i style="--w:0%"></i></u><b>0건</b></div></div><div class="tw2"><p><b>10,157개</b>한국 공식몰 리뷰</p><p><b>US$34.88</b>Olive Young Global 대만 페이지 판매가</p></div><p class="cp">한국에서는 정보형 페이지 「튼튼이비밀노트」가 여러 소재를 동시에 집행, 대만에서는 광고 미확인</p></div>
-      <div class="mk"><h3>대만 성인의 잇몸 상태</h3><div class="dn"><div><i style="--v:80.48%;font-size:22px">80.48%</i><b>치주질환 유병률</b><span>대만 성인</span></div><div><i style="--v:100%">6.7배</i><b>50~64세 위험도</b><span>18~34세 대비</span></div></div><p class="cp">고민이 큰 연령은 부모 세대, SNS에서 정보를 찾고 구매하는 연령은 자녀 세대로 구분</p></div>
-      <div class="mk"><h3>대만 SNS 광고 도달 규모</h3><div class="pb n3"><div><span>YouTube</span><u><i style="--w:100%"></i></u><b>1,910만</b></div><div class="hi"><span>Instagram</span><u><i style="--w:66%"></i></u><b>1,260만</b></div><div><span>TikTok</span><u><i style="--w:52%"></i></u><b>996만</b></div><div class="hi"><span>Threads</span><u><i style="--w:47%"></i></u><b>895만</b></div></div><p class="cp">Threads 전년 대비 34.6% 증가. 숏폼은 Instagram, 대화형 후기는 Threads에서 시작 (TikTok은 18세 이상 기준)</p></div>
-      <div class="mk"><h3>넘어야 할 두 가지</h3><div class="vs"><div><small>이름 혼동</small><p><b>PARODEX</b>신규 브랜드</p><i>≠</i><p><b lang="zh-Hant">牙周適</b>Parodontax, 활성 광고 약 510건</p></div><div><small>가격 차이</small><p><b>27ml</b>US$34.88</p><i>vs</i><p><b>90g</b>牙周適 NT$179</p></div></div><p class="cp">이름보다 「滴的牙膏」라는 제형을 먼저 기억시키고, 가격은 사용법과 근거 자료로 설명</p></div>
+    <div class="pgist"><div><span>제품</span><b>잇몸 앰플치약 2.0 (27ml)</b></div><div><span>타깃 (가설)</span><b>30~49세, 부모님 선물과 본인&nbsp;관리</b></div><div><span>활성 광고</span><b>한국 약 53건, 대만 0건</b></div></div>
+    <div class="mkt m3">
+      <div class="mk"><h3>이름 혼동</h3><div class="vs"><div><p><b>PARODEX</b>신규 브랜드</p><i>≠</i><p><b lang="zh-Hant">牙周適</b>활성 광고 약&nbsp;510건</p></div></div><p class="cp"><b>→ 소재 A 제형</b>이름보다 「滴的牙膏」를 먼저 기억시키기</p></div>
+      <div class="mk"><h3>대만 성인의 치주질환 유병률</h3><div class="big2">80.48%</div><p class="cp"><b>→ 소재 B 습관</b>불안 대신 매일의 양치 습관에서 시작하기</p></div>
+      <div class="mk"><h3>가격 차이</h3><div class="vs"><div><p><b>US$34.88</b>PARODEX 27ml</p><i>vs</i><p><b>NT$179</b>牙周適 90g</p></div></div><p class="cp"><b>→ 소재 C 부모님 선물</b>매일 쓰는 치약과 가격으로 경쟁하지 않기</p></div>
     </div>
-    <p class="concl">경쟁사 광고 다수가 「刷牙流血」 같은 불안에서 시작합니다. PARODEX는 ‘떨어뜨려 쓰는 치약’이라는 새로운 모습으로 먼저 궁금하게 만드는 전략을 제안합니다.</p>
+    <p class="concl">경쟁사 광고 다수는 「刷牙流血」 같은 불안에서, PARODEX는 ‘떨어뜨려 쓰는 치약’이라는 궁금증에서 시작</p>
     <details class="srcs"><summary>자료 출처 보기</summary><ul>
       <li><a href="https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=KR&q=%ED%8C%8C%EB%A1%9C%EB%8D%B1%EC%8A%A4&search_type=keyword_unordered" target="_blank" rel="noopener">Meta 광고 라이브러리</a> · 한국 「파로덱스」 활성 광고, 대만 「parodex」 전체 광고, 대만 「牙周適」 활성 광고 검색 결과</li>
       <li><a href="https://global.oliveyoung.com/tw/search/results?query=parodex" target="_blank" rel="noopener">Olive Young Global 대만 페이지</a> · <a href="https://parodex.kr/product/detail.html?product_no=13" target="_blank" rel="noopener">PARODEX 공식몰</a></li>
-      <li><a href="https://www.mohw.gov.tw/cp-16-63817-1.html" target="_blank" rel="noopener">대만 위생복리부</a> · 성인 치주질환 유병률 (2021.10.31 발표)</li>
-      <li><a href="https://datareportal.com/reports/digital-2027-taiwan" target="_blank" rel="noopener">DataReportal, Digital 2027 Taiwan</a> · 플랫폼별 광고 도달</li>
+      <li><a href="https://www.mohw.gov.tw/cp-16-63817-1.html" target="_blank" rel="noopener">대만 위생복리부</a> · 성인 치주질환 유병률 (2021.10.31 발표), <a href="https://www.mohw.gov.tw/cp-16-61714-1.html" target="_blank" rel="noopener">일반 치약의 제품 등록 의무</a></li>
+      <li><a href="https://datareportal.com/reports/digital-2027-taiwan" target="_blank" rel="noopener">DataReportal, Digital 2027 Taiwan</a> · 광고 도달 Instagram 1,260만, Threads 895만 (전년 대비 34.6% 증가)</li>
       <li><a href="https://shop.cosmed.com.tw/SalePage/Index/4955288" target="_blank" rel="noopener">COSMED 온라인몰</a> · 牙周適 90g 판매가</li>
     </ul></details>
   </div>
@@ -811,7 +812,7 @@ nav .links{max-width:none;overflow:visible;justify-content:space-between;gap:0}n
       <li><div class="fr9"><em>0~3초</em><svg viewBox="0 0 200 200" aria-hidden="true"><path d="M86 8h28a8 8 0 0 1 8 8v30H78V16a8 8 0 0 1 8-8z" fill="#1a2338"/><rect x="72" y="46" width="56" height="14" rx="5" fill="#3c5482"/><path d="M90 60h20v52l-7 22h-6l-7-22z" fill="#fff" stroke="#3c5482" stroke-width="4"/><path d="M92 86h16v25l-6 18h-4l-6-18z" fill="#c0457a"/><path d="M100 146c10 14 14 20 14 27a14 14 0 0 1-28 0c0-7 4-13 14-27z" fill="#c0457a"/><path d="M94 172a7 7 0 0 0 6 8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></svg><p lang="zh-Hant">刷牙，<br>也可以用滴的？</p></div><div class="kr"><b>한 방울이 떨어지는 장면</b>“양치, 떨어뜨려서도 할 수 있다고?”</div></li>
       <li><div class="fr9"><em>3~7초</em><svg viewBox="0 0 200 200" aria-hidden="true"><rect x="8" y="136" width="184" height="18" rx="9" fill="#3c5482"/><rect x="96" y="128" width="88" height="26" rx="10" fill="#3c5482"/><g fill="#fff" stroke="#9cb6e6" stroke-width="2"><rect x="102" y="98" width="12" height="32" rx="3"/><rect x="117" y="98" width="12" height="32" rx="3"/><rect x="132" y="98" width="12" height="32" rx="3"/><rect x="147" y="98" width="12" height="32" rx="3"/><rect x="162" y="98" width="12" height="32" rx="3"/></g><path d="M126 60c8 11 11 16 11 22a11 11 0 0 1-22 0c0-6 3-11 11-22zM153 34c7 10 10 14 10 19a10 10 0 0 1-20 0c0-5 3-9 10-19z" fill="#c0457a"/></svg><p lang="zh-Hant">不是擠的，是滴的。<br>一兩滴就好。</p></div><div class="kr"><b>칫솔에 1~2방울</b>“짜는 게 아니라 떨어뜨리는 치약, 한두 방울이면 충분합니다.”</div></li>
       <li><div class="fr9"><em>7~12초</em><svg viewBox="0 0 200 200" aria-hidden="true"><path d="M10 40h180v46c-14 18-32 18-45 0-13 18-32 18-45 0-13 18-32 18-45 0-13 18-31 18-45 0z" fill="#ef8f95"/><g fill="#fff" stroke="#cfd8ea" stroke-width="3"><path d="M14 92c12 14 28 14 38 0 4 26 0 62-8 76-8 8-14 8-22 0-8-14-12-50-8-76z"/><path d="M59 92c12 14 28 14 38 0 4 26 0 62-8 76-8 8-14 8-22 0-8-14-12-50-8-76z"/><path d="M104 92c12 14 28 14 38 0 4 26 0 62-8 76-8 8-14 8-22 0-8-14-12-50-8-76z"/><path d="M149 92c12 14 28 14 38 0 4 26 0 62-8 76-8 8-14 8-22 0-8-14-12-50-8-76z"/></g><path d="M14 90c14 18 30 18 41 0 13 18 32 18 45 0 13 18 32 18 45 0 11 18 27 18 41 0" fill="none" stroke="#ff751f" stroke-width="5" stroke-dasharray="2 10" stroke-linecap="round"/></svg><p lang="zh-Hant">牙齒跟牙齦的交界，<br>很多人都會漏掉。</p></div><div class="kr"><b>치아와 잇몸 경계 확대</b>“치아와 잇몸의 경계는 많은 사람이 놓치는 부분입니다.”</div></li>
-      <li><div class="fr9"><em>12~15초</em><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="46" cy="62" r="18" fill="#ff9c4a"/><g stroke="#ff9c4a" stroke-width="5" stroke-linecap="round"><path d="M46 30v-8M46 102v-8M14 62H6M86 62h-8M23 39l-6-6M75 91l-6-6M69 39l6-6M17 91l6-6"/></g><path d="M162 40a26 26 0 1 0 14 44 22 22 0 0 1-14-44z" fill="#3c5482"/><rect x="74" y="112" width="52" height="66" rx="10" fill="#c0457a"/><rect x="84" y="98" width="32" height="16" rx="4" fill="#3c5482"/><path d="M90 72h20a5 5 0 0 1 5 5v21H85V77a5 5 0 0 1 5-5z" fill="#1a2338"/><rect x="82" y="134" width="36" height="22" rx="4" fill="#fff"/></svg><p lang="zh-Hant">每天早晚，<br>把牙齦也刷進去。<small>配合正確刷牙習慣，幫助維持牙齦健康</small></p></div><div class="kr"><b>제품 정면 + 필수 문구</b>“매일 아침저녁, 잇몸까지 함께 닦아 주세요.” KOC 협업 영상에는 「合作」 표시</div></li>
+      <li><div class="fr9"><em>12~15초</em><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="46" cy="62" r="18" fill="#ff9c4a"/><g stroke="#ff9c4a" stroke-width="5" stroke-linecap="round"><path d="M46 30v-8M46 102v-8M14 62H6M86 62h-8M23 39l-6-6M75 91l-6-6M69 39l6-6M17 91l6-6"/></g><path d="M162 40a26 26 0 1 0 14 44 22 22 0 0 1-14-44z" fill="#3c5482"/><rect x="74" y="112" width="52" height="66" rx="10" fill="#c0457a"/><rect x="84" y="98" width="32" height="16" rx="4" fill="#3c5482"/><path d="M90 72h20a5 5 0 0 1 5 5v21H85V77a5 5 0 0 1 5-5z" fill="#1a2338"/><rect x="82" y="134" width="36" height="22" rx="4" fill="#fff"/></svg><p lang="zh-Hant">每天早晚，<br>把牙齦也刷進去。<small>配合正確刷牙習慣，清新口氣，幫助去除牙菌斑</small></p></div><div class="kr"><b>제품 정면 + 필수 문구</b>“매일 아침저녁, 잇몸까지 함께 닦아 주세요.” 효능은 일반 치약에 허용되는 표현만 사용</div></li>
     </ol>
     <div class="hooks">
       <div><h3>소재 A<small>제형</small></h3><p lang="zh-Hant">刷牙，也可以用滴的？<span>양치, 떨어뜨려서도 할 수 있다고?</span></p><p lang="zh-Hant">這瓶不是精華液，是牙膏<span>이 병은 세럼이 아니라 치약</span></p></div>
@@ -824,20 +825,19 @@ nav .links{max-width:none;overflow:visible;justify-content:space-between;gap:0}n
 
 <section class="band" id="plan-test" data-pg="plan">
   <div class="wrap">
-    <div class="head"><h2>4주 테스트와 판단 기준</h2><p>작게 시작해 숫자로 고르고, 반응이 확인된 소재만 확장합니다. 인원은 모두 예시입니다.</p></div>
-    <ol class="wk">
-      <li><span>준비 2주</span><b>섭외·발송</b><em>KOC 20명 섭외, 제품 발송, 제품 등록과 문구 확인</em></li>
-      <li><span>1주 차</span><b>소재 테스트</b><em>소재 3종 × 첫 문장 2개, 총 6편 집행</em></li>
-      <li><span>2주 차</span><b>KOC 발행</b><em>2주 사용한 KOC의 체험 콘텐츠 발행</em></li>
-      <li><span>3주 차</span><b>선별</b><em>상위 20%인 4명의 콘텐츠를 광고 소재로 전환</em></li>
-      <li><span>4주 차</span><b>확장·기록</b><em>KOL 1~2명 협업, 성공과 실패 이유를 팀에 공유</em></li>
-    </ol>
+    <div class="head"><h2>KOC 섭외와 4주 테스트</h2><p>작게 시작해 숫자로 고르고, 반응이 확인된 소재만 확장합니다. 인원은 모두 예시입니다.</p></div>
     <div class="duo">
-      <div class="card"><h3>KOC 섭외 메시지 예시</h3><p class="dm" lang="zh-Hant">嗨～看到你上週分享換牙刷的心得，留言好多人在問你牙膏用哪一款，所以想先找你聊聊。我們是韓國的 PARODEX，做的是用滴的安瓶牙膏。想先寄一瓶給你試用兩週，覺得不適合也沒關係，不用勉強發文。如果願意分享，貼文要標示合作，文案我會先幫你確認有沒有不能寫的詞。</p><p class="note">상대의 최근 게시물에서 제안 이유를 찾고, 사용 후 거절할 수 있다는 점과 광고 표시 원칙을 먼저 안내</p></div>
-      <div class="card"><h3>KOC 선정 기준</h3><dl class="jt nar"><div><dt>댓글</dt><dd>본인 경험을 묻고 답하는 대화가 있는 계정</dd></div><div><dt>콘텐츠</dt><dd>최근 3개월 안에 생활용품 사용 후기를 올린 계정</dd></div><div><dt>표현</dt><dd>치료 효과를 단정하거나 과장한 이력이 없는 계정</dd></div><div><dt>원칙</dt><dd>광고 표시와 콘텐츠 사용권 계약에 동의한 계정</dd></div></dl></div>
-      <div class="card calc"><h3 style="margin:0">손익분기 ROAS</h3><output id="mo" for="mg">250%</output><label for="mg"><span>공헌이익률 (예시)</span><b id="mv">40%</b></label><input type="range" id="mg" min="20" max="70" step="5" value="40"><p class="note" style="margin:0">손익분기 ROAS = 1 ÷ 공헌이익률. 공헌이익률은 판매가에서 원가·배송비·수수료를 뺀 비율이며, 실제 값은 입사 후 확인</p></div>
-      <div class="card"><h3>숫자에 따른 다음 행동</h3><dl class="jt"><div><dt>3초 유지율이 낮은 경우</dt><dd>첫 문장만 바꿔 2~3일 안에 재제작</dd></div><div><dt>클릭은 많고 구매가 적은 경우</dt><dd>광고와 상세 페이지의 이야기가 이어지는지 확인</dd></div><div><dt>손익분기 ROAS를 넘은 경우</dt><dd>예산 확대, 해당 KOC와 재계약</dd></div></dl></div>
+      <div class="card"><h3>KOC 섭외 메시지 예시</h3><p class="dm" lang="zh-Hant">嗨～看到你上週分享換牙刷的心得，留言好多人在問你牙膏用哪一款，所以想先找你聊聊。我們是韓國的 PARODEX，做的是用滴的安瓶牙膏。想先寄一瓶給你試用兩週，覺得不適合也沒關係，不用勉強發文。如果願意分享，貼文要標示合作，文案我會先幫你確認有沒有不能寫的詞。</p><p class="note">선정 기준: 경험을 묻고 답하는 댓글, 최근 3개월 안의 생활용품 후기, 과장 표현 이력이 없는 계정</p></div>
+      <div class="card"><h3>구매 경로에 따른 판단 기준</h3><dl class="jt one"><div><dt>자사 구매 페이지로 연결</dt><dd>손익분기 ROAS 이상이면 예산&nbsp;확대<small>1 ÷ 공헌이익률 <span class="nb">(예시: 40%면 250%)</span></small></dd></div><div><dt>Olive Young Global로 연결</dt><dd>링크 클릭률로 우선 비교<small>외부 몰은 광고별 구매 확인이 어려운 점을 고려</small></dd></div></dl></div>
     </div>
+    <ol class="wk">
+      <li><span>시작 전</span><b>등록 후 발송</b><em>제품 등록과 문구 확인을 마친 뒤 KOC 20명에게 발송, 소재&nbsp;6편 제작</em></li>
+      <li><span>1주 차</span><b>소재 테스트</b><em>Instagram에서 소재&nbsp;3종 × 첫&nbsp;문장&nbsp;2개 집행, KOC는 제품 사용 시작</em></li>
+      <li><span>2주 차</span><b>수정·재제작</b><em>3초 유지율이 낮은 소재의 첫&nbsp;문장 교체</em></li>
+      <li><span>3주 차</span><b>KOC 발행</b><em>2주 사용한 후기를 Threads와 Instagram에 발행, 「合作」 표시</em></li>
+      <li><span>4주 차</span><b>선별·기록</b><em>상위 20%인 4명의 콘텐츠를 광고로 전환, 이유를 기록해 팀에 공유</em></li>
+    </ol>
+    <p class="note">대만에서 일반 치약은 제품 등록 후에만 판매·무상 제공·체험 제공 가능 · 대만 판매처는 Olive Young Global만 확인 (2026.12.25)</p>
   </div>
 </section>
 
@@ -966,7 +966,6 @@ const shPlay=()=>{clearInterval(sT);if(!still)sT=setInterval(()=>shGo(si+1),2600
 const lb=document.getElementById("lb"),lbi=lb.querySelector("img");
 document.addEventListener("click",e=>{const b=e.target.closest("[data-full]");if(!b)return;lbi.src=b.dataset.full;lbi.alt=b.dataset.cap;lb.querySelector("p").textContent=b.dataset.cap;lb.showModal()});
 lb.addEventListener("click",e=>{if(e.target===lb||e.target.closest(".x"))lb.close()});
-const mg=document.getElementById("mg"),mo=document.getElementById("mo"),mv=document.getElementById("mv");const roas=()=>{mv.textContent=mg.value+"%";mo.textContent=Math.round(10000/mg.value)+"%"};mg.addEventListener("input",roas);roas();
 const cp=document.getElementById("cp");cp.addEventListener("click",async()=>{try{await navigator.clipboard.writeText("heysoda0311@naver.com");cp.textContent="복사됨"}catch(e){cp.textContent="직접 선택해 복사해 주세요"}setTimeout(()=>cp.textContent="이메일 복사",2000)});
 }
 
